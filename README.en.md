@@ -1,6 +1,6 @@
 # Alien Trilogy 360
 
-[Português (Brasil)](README.md) · **English** · [Español](README.es.md)
+[PortuguÃªs (Brasil)](README.md) Â· **English** Â· [EspaÃ±ol](README.es.md)
 
 A community port of *Alien Trilogy* to Xbox 360 by Matheus, based on [Alien Trilogy: Enhanced Version](https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version) by Atlantean / NobleElite. The game logic runs natively and uses data imported from your own US PlayStation disc (SLUS-00007).
 
@@ -28,3 +28,9 @@ The [HD texture guide](platform/xbox360/TEXTURAS-HD.md) covers converting compat
 ## Credits and license
 
 Xbox 360 port by Matheus. Base code by Atlantean / NobleElite under the [MIT license](LICENSE). *Alien Trilogy* (1996) was developed by Probe Entertainment and published by Acclaim. This is an independent fan project.
+
+## Channels
+
+[Matherzin](https://www.youtube.com/@matherzin) · [Lil Matt](https://www.youtube.com/@LilMattGaming)
+
+[Installation guide](INSTALL.md)

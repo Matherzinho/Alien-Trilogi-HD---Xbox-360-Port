@@ -117,3 +117,7 @@ CMakeFiles/
 !/README.en.md
 !/README.es.md
 /decompilation/third_party/
+
+!/INSTALL.md
+
+!/docs/

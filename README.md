@@ -1,19 +1,19 @@
 # Alien Trilogy 360
 
-**Português (Brasil)** · [English](README.en.md) · [Español](README.es.md)
+**PortuguÃªs (Brasil)** Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)
 
-Port comunitário de *Alien Trilogy* para Xbox 360, desenvolvido por Matheus. O código parte de [Alien Trilogy: Enhanced Version](https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version), de Atlantean / NobleElite. O port executa a lógica nativamente e usa os dados da edição americana de PlayStation (SLUS-00007) importados do seu próprio disco.
+Port comunitÃ¡rio de *Alien Trilogy* para Xbox 360, desenvolvido por Matheus. O cÃ³digo parte de [Alien Trilogy: Enhanced Version](https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version), de Atlantean / NobleElite. O port executa a lÃ³gica nativamente e usa os dados da ediÃ§Ã£o americana de PlayStation (SLUS-00007) importados do seu prÃ³prio disco.
 
 ## Estado do projeto
 
-- Campanha com progressão, checkpoints e a opção de salvar durante uma missão.
-- Controles com sensibilidade e zonas mortas independentes para os dois analógicos.
-- Texturas e vídeos aprimorados opcionais. O código inclui suporte aos quadros HD do ataque do Facehugger e filtragem das explosões de perto.
-- A varredura automatizada abriu 36 mapas no Xbox 360. Checkpoints foram testados nas 35 missões. A campanha completa jogada do início ao fim ainda precisa de validação.
+- Campanha com progressÃ£o, checkpoints e a opÃ§Ã£o de salvar durante uma missÃ£o.
+- Controles com sensibilidade e zonas mortas independentes para os dois analÃ³gicos.
+- Texturas e vÃ­deos aprimorados opcionais. O cÃ³digo inclui suporte aos quadros HD do ataque do Facehugger e filtragem das explosÃµes de perto.
+- A varredura automatizada abriu 36 mapas no Xbox 360. Checkpoints foram testados nas 35 missÃµes. A campanha completa jogada do inÃ­cio ao fim ainda precisa de validaÃ§Ã£o.
 
 ## Compilar
 
-Em um ambiente Linux com Python 3, CMake, Ninja e um toolchain Xbox 360 compatível com o projeto:
+Em um ambiente Linux com Python 3, CMake, Ninja e um toolchain Xbox 360 compatÃ­vel com o projeto:
 
 ```sh
 python3 tools/import_pc_ps1.py --disc "/caminho/Alien Trilogy (USA).cue"
@@ -21,10 +21,16 @@ bash platform/xbox360/build.sh
 bash platform/xbox360/package.sh
 ```
 
-O script de build procura o SDK em `~/xsdk`. Use a variável `XSDK` para indicar outro caminho. O pacote local sai em `dist/AlienTrilogy`.
+O script de build procura o SDK em `~/xsdk`. Use a variÃ¡vel `XSDK` para indicar outro caminho. O pacote local sai em `dist/AlienTrilogy`.
 
-O [guia de texturas HD](platform/xbox360/TEXTURAS-HD.md) explica a conversão de um pacote compatível. Os dados do disco, texturas, vídeos e executáveis do jogo ficam fora deste repositório.
+O [guia de texturas HD](platform/xbox360/TEXTURAS-HD.md) explica a conversÃ£o de um pacote compatÃ­vel. Os dados do disco, texturas, vÃ­deos e executÃ¡veis do jogo ficam fora deste repositÃ³rio.
 
-## Créditos e licença
+## CrÃ©ditos e licenÃ§a
 
-Port para Xbox 360 por Matheus. Código-base por Atlantean / NobleElite, sob a [licença MIT](LICENSE). *Alien Trilogy* (1996) foi desenvolvido pela Probe Entertainment e publicado pela Acclaim. Este é um projeto de fãs independente.
+Port para Xbox 360 por Matheus. CÃ³digo-base por Atlantean / NobleElite, sob a [licenÃ§a MIT](LICENSE). *Alien Trilogy* (1996) foi desenvolvido pela Probe Entertainment e publicado pela Acclaim. Este Ã© um projeto de fÃ£s independente.
+
+## Canais
+
+[Matherzin](https://www.youtube.com/@matherzin) · [Lil Matt](https://www.youtube.com/@LilMattGaming)
+
+[Guia de instalação](INSTALL.md)
