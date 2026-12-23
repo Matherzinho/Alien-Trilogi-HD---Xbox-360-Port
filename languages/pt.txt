@@ -1,0 +1,3685 @@
+// Alien Trilogy: Remastered - Portuguese language pack (written for this game; tools/build_portuguese_pack.py).
+// Corrections welcome: edit this file, or the tables in tools/build_portuguese_pack.py.
+@name Português (Brasil)
+@code pt
+
+Continue
+= Continuar
+
+Continue from mission
+= Continuar da missão
+
+with your saved equipment.
+= com o equipamento salvo.
+
+Return to your current game.
+= Voltar ao jogo atual.
+
+Resume Game
+= Retomar
+
+Start
+= Iniciar
+
+Choose a difficulty and begin the solo campaign.
+= Escolha uma dificuldade e comece a campanha solo.
+
+Extermination
+= Extermínio
+
+Hunt Xenomorphs with a squad of Alien Handlers across three Colony missions.
+= Cace xenomorfos com um esquadrão de domadores em três missões da colônia.
+
+Survival
+= Sobrevivência
+
+Fight waves in Classic Survival or face five Queens in Queen's Revenge!
+= Enfrente ondas na Sobrevivência clássica ou cinco Rainhas em «A vingança da Rainha!».
+
+Custom Maps
+= Mapas próprios
+
+Custom map support is planned for a future update.
+= O suporte a mapas próprios virá em uma atualização futura.
+
+Online Co-Op
+= Cooperativo online
+
+Online Co-op
+= Cooperativo online
+
+Host or join the full campaign or either Survival mode with a friend.
+= Jogue a campanha ou um modo Sobrevivência com um amigo, criando ou entrando em uma sala.
+
+Load
+= Carregar
+
+Choose an end-of-mission save and restore your equipment and progress.
+= Escolha um save de fim de missão e recupere equipamento e progresso.
+
+Options
+= Opções
+
+Adjust graphics, display, audio, and controls.
+= Gráficos, tela, som e controles.
+
+Play Game
+= Jogar
+
+Start, load or continue the campaign, Survival, Extermination or online co-op.
+= Comece, carregue ou continue a campanha, a Sobrevivência, o Extermínio ou o cooperativo online.
+
+Enter Password
+= Senha
+
+Enter an original level password or cheat code.
+= Digite uma senha de fase do jogo original ou um código.
+
+Stats
+= Estatísticas
+
+Review campaign progress, Survival records, and achievements.
+= Progresso da campanha, recordes da Sobrevivência e conquistas.
+
+Replays
+= Replays
+
+Watch recorded gameplay and open its screenshots.
+= Veja partidas gravadas e suas capturas.
+
+Exit
+= Sair
+
+Close Alien Trilogy and return to Windows.
+= Fechar Alien Trilogy e voltar ao sistema.
+
+F1: Options
+= F1: Opções
+
+Arrow keys: select/change   Enter: confirm   Esc: back
+= Setas: escolher/alterar   Enter: confirmar   Esc: voltar
+
+Victory
+= Vitória
+
+Campaign missions cleared
+= Missões da campanha concluídas
+
+Perfect
+= Perfeito
+
+Survival runs
+= Partidas de Sobrevivência
+
+Wins
+= Vitórias
+
+Survival kills
+= Abates na Sobrevivência
+
+Deaths
+= Mortes
+
+Ammo used
+= Munição usada
+
+Minutes played
+= Minutos jogados
+
+Best score
+= Melhor pontuação
+
+Best waves
+= Mais ondas
+
+Achievements
+= Conquistas
+
+Points
+= Pontos
+
+Saved replays
+= Replays salvos
+
+Continue Extermination - Level
+= Continuar Extermínio - nível
+
+3: Queen's Lair
+= 3: Covil da Rainha
+
+Play Extermination
+= Jogar Extermínio
+
+Load Extermination
+= Carregar Extermínio
+
+Back
+= Voltar
+
+Continue Extermination
+= Continuar Extermínio
+
+Clear three Colony decks, recover crew ID tags and defeat the Queen.
+= Limpe três conveses da colônia, recupere as placas de identificação da tripulação e derrote a Rainha.
+
+Pick up from the Extermination level you reached (its own save, apart from the story and co-op).
+= Continue do nível de Extermínio que você alcançou (save próprio, separado da história e do cooperativo).
+
+Play the Extermination level saved in this slot.
+= Jogar o nível de Extermínio salvo neste espaço.
+
+Save this Extermination level to this slot (you restart it from its beginning).
+= Salvar este nível neste espaço (ele recomeça do início).
+
+Save this Extermination level to one of Extermination's own slots.
+= Salvar este nível em um dos espaços do Extermínio.
+
+Load a level from Extermination's own save slots.
+= Carregar um nível dos espaços de save do Extermínio.
+
+Play an Extermination level from one of its three save slots.
+= Jogar um nível de Extermínio de um dos três espaços.
+
+Extermination level
+= Nível de Extermínio
+
+saved to slot
+= salvo no espaço
+
+Watch Replay
+= Ver replay
+
+Screenshots
+= Capturas
+
+Older Replay
+= Replay anterior
+
+Newer Replay
+= Replay seguinte
+
+Unlocked Achievements
+= Conquistas desbloqueadas
+
+All Achievements
+= Todas as conquistas
+
+Survival Run History
+= Histórico da Sobrevivência
+
+Previous achievement
+= Conquista anterior
+
+Next achievement
+= Próxima conquista
+
+No recorded gameplay yet.
+= Ainda não há partidas gravadas.
+
+No achievements unlocked yet.
+= Ainda não há conquistas.
+
+points
+= pontos
+
+Unlocked
+= Desbloqueada
+
+Locked
+= Bloqueada
+
+/101 unlocked
+= /101 desbloqueadas
+
+No Survival runs recorded.
+= Ainda não há partidas de Sobrevivência.
+
+Run History
+= Histórico
+
+Previous run
+= Partida anterior
+
+Next run
+= Próxima partida
+
+Main menu
+= Menu principal
+
+Play the selected recorded mission or Survival run.
+= Reproduzir a gravação escolhida.
+
+Open the screenshot folder for this replay.
+= Abrir a pasta de capturas deste replay.
+
+Select an older recording.
+= Gravação anterior.
+
+Select a more recent recording.
+= Gravação seguinte.
+
+Browse the achievements you have earned.
+= Ver as conquistas obtidas.
+
+Browse the full achievement list and its requirements.
+= Ver todas as conquistas e seus requisitos.
+
+Review kills, accuracy, waves, and score for each recorded run.
+= Abates, precisão, ondas e pontos de cada partida gravada.
+
+View the previous achievement in this list.
+= Conquista anterior da lista.
+
+View the next achievement in this list.
+= Próxima conquista da lista.
+
+View an older Survival run.
+= Partida de Sobrevivência anterior.
+
+View a more recent Survival run.
+= Partida de Sobrevivência seguinte.
+
+No screenshots for this replay yet.
+= Ainda não há capturas deste replay.
+
+Could not open the screenshots folder.
+= Não foi possível abrir a pasta de capturas.
+
+Replay data could not be played.
+= Não foi possível reproduzir o replay.
+
+Replay recording stopped
+= Gravação interrompida
+
+Arena
+= Arena
+
+Xeno Skulls
+= Caveiras xeno
+
+Play Classic Survival
+= Sobrevivência clássica
+
+Play Queen's Revenge!
+= A vingança da Rainha!
+
+Scoring Skulls
+= Caveiras de pontuação
+
+Fun Skulls
+= Caveiras de diversão
+
+ON
+= SIM
+
+OFF
+= NÃO
+
+No score
+= Sem pontos
+
+Survive ten waves and defeat the final Queen in the selected arena.
+= Sobreviva a dez ondas e derrote a Rainha final na arena escolhida.
+
+Cycle between Colony Hive, Foundry Lair, and Derelict Lair.
+= Colmeia da colônia, Covil da fundição ou Covil da carcaça.
+
+Start with all five weapons and defeat five Queens in one wave.
+= Comece com as cinco armas e derrote cinco Rainhas em uma onda.
+
+Choose modifiers for your next Survival run.
+= Modificadores para a próxima partida.
+
+Increase the challenge for a higher final score.
+= Mais dificuldade para mais pontos.
+
+Change the rules for fun and disable scoring for the run.
+= Mude as regras por diversão; a partida não pontua.
+
+Enabling any Fun Skull makes the run unscored.
+= Com uma caveira de diversão, a partida não pontua.
+
+Arena map unavailable
+= Mapa da arena indisponível
+
+White: start\nAmber: elevators
+= Branco: início\nÂmbar: elevadores
+
+Missing arena files for
+= Faltam arquivos de arena:
+
+Classic Survival
+= Sobrevivência clássica
+
+Queen's Revenge!
+= A vingança da Rainha!
+
+Campaign
+= Campanha
+
+Host game
+= Criar partida
+
+Host IP
+= IP do anfitrião
+
+Paste invitation code
+= Colar código de convite
+
+Invitation code: pasted
+= Código de convite: colado
+
+Join game
+= Entrar
+
+Difficulty
+= Dificuldade
+
+TCP port
+= Porta TCP
+
+Mode
+= Modo
+
+Mode: Campaign
+= Modo: campanha
+
+Mode: Classic Survival
+= Modo: sobrevivência clássica
+
+Mode: Queen's Revenge!
+= Modo: a vingança da Rainha!
+
+Start session
+= Iniciar sessão
+
+Copy invitation code
+= Copiar código de convite
+
+Leave lobby
+= Sair da sala
+
+Ready - waiting
+= Pronto - aguardando
+
+Ready
+= Pronto
+
+Scores
+= Pontos
+
+Exit to main menu
+= Menu principal
+
+Return to co-op lobby
+= Voltar à sala
+
+Disconnect
+= Desconectar
+
+TEAM SCORE
+= PONTOS DA EQUIPE
+
+Open a lobby using the selected mode and arena.
+= Abrir uma sala com o modo e a arena escolhidos.
+
+Choose the campaign or a Survival mode.
+= A campanha ou um modo Sobrevivência.
+
+Enter the host's IP address before joining.
+= Digite o IP do anfitrião antes de entrar.
+
+Connect using the host's address, TCP port, and invitation code.
+= Conectar com o endereço, a porta TCP e o código do anfitrião.
+
+Set the connection port. Both players must use the same port.
+= Porta de conexão. Os dois jogadores precisam usar a mesma.
+
+Start the selected mode once your teammate is ready.
+= Iniciar o modo quando seu parceiro estiver pronto.
+
+Copy the session invitation to share with your teammate.
+= Copiar o convite para o seu parceiro.
+
+Close your connection and return to the main menu.
+= Encerrar a conexão e voltar ao menu.
+
+You are ready. The host can start the campaign.
+= Você está pronto. O anfitrião pode iniciar.
+
+Tell the host you are ready to play.
+= Avisar ao anfitrião que você está pronto.
+
+View the team's points, kills, and deaths.
+= Pontos, abates e mortes da equipe.
+
+Return to the lobby with your teammate after the campaign.
+= Voltar à sala com seu parceiro após a campanha.
+
+Leave the co-op session and return to the main menu.
+= Sair do cooperativo e voltar ao menu.
+
+The host advances after a pass or retries a failed mission.
+= O anfitrião avança após vencer ou repete a missão se falhar.
+
+Paste the invitation code shared by the host.
+= Cole o código do anfitrião.
+
+Set the difficulty for the next hosted campaign.
+= Dificuldade da próxima campanha que você criar.
+
+Type the host IPv4 address. Enter to finish.
+= Digite o IPv4 do anfitrião. Enter para terminar.
+
+Type TCP port (1-65535). Enter to finish.
+= Digite a porta TCP (1-65535). Enter para terminar.
+
+Unavailable during co-op
+= Indisponível no cooperativo
+
+Cheats unavailable in co-op
+= Códigos indisponíveis no cooperativo
+
+Cheats are disabled during online co-op.
+= Os códigos ficam desativados no cooperativo online.
+
+9mm Pistol
+= Pistola 9 mm
+
+Shotgun
+= Espingarda
+
+Flamethrower
+= Lança-chamas
+
+Pulse Rifle
+= Rifle de pulso
+
+Smart Gun
+= Smartgun
+
+Smartgun
+= Smartgun
+
+Pulse rifle
+= Rifle de pulso
+
+Pistol
+= Pistola
+
+9mm automatic
+= Automática 9 mm
+
+Batteries
+= Baterias
+
+Mission
+= Missão
+
+Save Game
+= Salvar
+
+Load Game
+= Carregar
+
+Exit Game
+= Sair do jogo
+
+Selected
+= Equipada
+
+Available
+= Disponível
+
+Not available
+= Indisponível
+
+Ammunition
+= Munição
+
+Clips
+= Carregadores
+
+Inspect this weapon and equip it if you own it.
+= Examinar a arma e equipá-la, se você a tiver.
+
+Check available batteries and use one on a nearby compatible panel.
+= Ver as baterias e usar uma em um painel próximo.
+
+Review mission objectives and the map if you have the Auto Mapper.
+= Objetivos da missão e mapa, se você tiver o automapa.
+
+End the current session and return to the title screen.
+= Encerrar a partida e voltar à tela de título.
+
+Return to the title screen.
+= Voltar à tela de título.
+
+Open the confirmation to quit Alien Trilogy.
+= Sair de Alien Trilogy.
+
+batteries available
+= baterias disponíveis
+
+Weapon not available
+= Arma indisponível
+
+You have not collected this weapon.
+= Você ainda não pegou esta arma.
+
+Retry Mission
+= Repetir missão
+
+Quit Game
+= Sair do jogo
+
+Continue game
+= Continuar
+
+Save game
+= Salvar
+
+MISSION ASSESSMENT
+= RELATÓRIO DA MISSÃO
+
+Aliens
+= Aliens
+
+ENTER PASSWORD
+= DIGITE A SENHA
+
+LEVEL PASSWORD
+= SENHA DA FASE
+
+MISSION COMPLETE
+= MISSÃO CUMPRIDA
+
+MISSION FAILED
+= MISSÃO FALHOU
+
+Required
+= Necessário
+
+Continue to the mission result options.
+= Ir às opções de fim de missão.
+
+Reveal the full mission statistics.
+= Mostrar todas as estatísticas.
+
+Restart the failed mission from its entrance.
+= Recomeçar a missão que falhou desde a entrada.
+
+Proceed to the next mission.
+= Passar à próxima missão.
+
+Choose a slot for your mission progress and equipment.
+= Escolha um espaço para o progresso e o equipamento.
+
+Progress and carried loot saved.
+= Progresso e equipamento salvos.
+
+Enter
+= Confirmar
+
+Submit the entered level password or cheat code.
+= Confirmar a senha ou o código.
+
+CHEATS ACTIVATED
+= CÓDIGOS ATIVADOS
+
+INVALID PASSWORD
+= SENHA INVÁLIDA
+
+Progress not saved
+= Progresso não salvo
+
+Continue without saving
+= Continuar sem salvar
+
+Your progress is not saved. Quitting before your next save loses this mission.
+= Seu progresso não foi salvo. Se sair antes do próximo save, você perde esta missão.
+
+Player indestructible: On
+= Invencível: sim
+
+Player indestructible: Off
+= Invencível: não
+
+Unlimited ammunition: On
+= Munição infinita: sim
+
+Unlimited ammunition: Off
+= Munição infinita: não
+
+Gimme weapons
+= Todas as armas
+
+Starting level
+= Fase inicial
+
+Player indestructible
+= Invencível
+
+Toggle protection from damage.
+= Ligar ou desligar a proteção contra dano.
+
+Unlimited ammunition
+= Munição infinita
+
+Toggle unlimited ammunition.
+= Ligar ou desligar a munição infinita.
+
+Grant all weapons.
+= Receber todas as armas.
+
+Choose which mission a new campaign starts on.
+= Missão inicial de uma campanha nova.
+
+Manage the cheats unlocked by password.
+= Gerenciar os códigos liberados por senha.
+
+SFX and music
+= Efeitos e música
+
+Controls
+= Controles
+
+Camera Sway
+= Balanço da câmera
+
+Graphics
+= Gráficos
+
+Credits
+= Créditos
+
+Language
+= Idioma
+
+Cheats
+= Códigos
+
+Volume
+= Volume
+
+Difficulty (Locked)
+= Dificuldade (bloqueada)
+
+Camera Sway: Sway and bob
+= Balanço da câmera: balanço e oscilação
+
+Camera Sway: Bob only
+= Balanço da câmera: só oscilação
+
+Camera Sway: Off
+= Balanço da câmera: não
+
+Choose the language the game is shown in. Language packs go in the languages folder.
+= Idioma do jogo. Os pacotes de idioma ficam na pasta «languages».
+
+Adjust sound effects, music, and headphone audio.
+= Efeitos sonoros, música e áudio para fones.
+
+Set keyboard, mouse, and controller inputs.
+= Teclado, mouse e controle.
+
+Choose the default difficulty for a new campaign.
+= Dificuldade de uma campanha nova.
+
+Sway and bob tilts the camera from side to side with each step, as the original does. Bob only keeps the up and down bob. Off holds the camera still.
+= Balanço e oscilação inclina a câmera de lado a lado a cada passo, como no original. Só oscilação mantém o movimento de subir e descer. Não deixa a câmera parada.
+
+Set the display mode, resolution, monitor, frame rate and brightness.
+= Modo de tela, resolução, monitor, quadros por segundo e brilho.
+
+Set rendering, the graphics API, antialiasing and texture filtering.
+= Renderização, API gráfica, antisserrilhado e filtragem de texturas.
+
+Modern Enhancements
+= Melhorias modernas
+
+Optional modern changes: field of view, crosshair, weapon switching, HD textures and more.
+= Mudanças modernas opcionais: campo de visão, mira, troca de arma, texturas HD e mais.
+
+Read the credits for Alien Trilogy: Remastered and the original game.
+= Créditos de Alien Trilogy: Remastered e do jogo original.
+
+Scroll to see the credits: Alien Trilogy: Remastered, then the original game.
+= Role para ver os créditos: Alien Trilogy: Remastered e depois o original.
+
+Return to the main menu.
+= Voltar ao menu principal.
+
+Return to the previous menu.
+= Voltar ao menu anterior.
+
+Difficulty stays locked for the current campaign.
+= Nesta campanha a dificuldade não muda.
+
+Difficulty is locked for this campaign.
+= A dificuldade desta campanha está bloqueada.
+
+selected for the next mission
+= escolhida para a próxima missão
+
+Select the easiest campaign difficulty.
+= A dificuldade mais fácil.
+
+Select the standard campaign difficulty.
+= A dificuldade normal.
+
+Select the hardest campaign difficulty.
+= A dificuldade mais difícil.
+
+Save anywhere: On
+= Salvar em qualquer lugar: sim
+
+Save anywhere: Off
+= Salvar em qualquer lugar: não
+
+Save anywhere
+= Salvar em qualquer lugar
+
+Save and load the campaign at any moment from the pause menu (F5 saves, F8 loads). Off keeps the original saving.
+= Salve e carregue a campanha quando quiser pelo menu de pausa (F5 salva, F8 carrega). «Não» mantém o save original.
+
+Save State
+= Salvar estado
+
+Load State
+= Carregar estado
+
+Save the game exactly as it is now.
+= Salvar o jogo exatamente como está.
+
+Return to a moment you saved.
+= Voltar a um momento salvo.
+
+Save the game exactly as it is now to this slot.
+= Salvar o jogo exatamente como está neste espaço.
+
+Return to the moment saved in this slot.
+= Voltar ao momento salvo neste espaço.
+
+Save anywhere is off (Options)
+= Salvar em qualquer lugar está desativado (Opções)
+
+Save states are for the solo campaign only
+= Só na campanha solo
+
+Cannot save now
+= Não é possível salvar agora
+
+Cannot save while dead
+= Não é possível salvar morto
+
+Cannot save with a facehugger attached
+= Não é possível salvar com um facehugger no rosto
+
+This slot has no save state
+= Este espaço está vazio
+
+This save state is from another version of the game
+= Este save é de outra versão do jogo
+
+This save state is damaged
+= Este save está danificado
+
+This file is not a save state
+= Este arquivo não é um save
+
+The saved mission is not installed
+= A missão salva não está instalada
+
+This save state is from a different map
+= Este save é de outro mapa
+
+Fire
+= Atirar
+
+Grenade / secondary fire
+= Granada / tiro secundário
+
+Use
+= Usar
+
+Next weapon
+= Próxima arma
+
+Previous weapon
+= Arma anterior
+
+Sprint
+= Correr
+
+Objectives
+= Objetivos
+
+Auto mapper
+= Automapa
+
+Auto Mapper
+= Automapa
+
+Pause
+= Pausa
+
+Forward
+= Avançar
+
+Backward
+= Recuar
+
+Strafe left
+= Passo à esquerda
+
+Strafe right
+= Passo à direita
+
+Restart
+= Reiniciar
+
+Left mouse
+= Botão esquerdo
+
+Right mouse
+= Botão direito
+
+Middle mouse
+= Botão do meio
+
+Mouse sensitivity
+= Sensibilidade do mouse
+
+Invert mouse: On
+= Inverter mouse: sim
+
+Invert mouse: Off
+= Inverter mouse: não
+
+Invert mouse
+= Inverter mouse
+
+Restore defaults
+= Restaurar padrões
+
+Controller settings
+= Ajustes do controle
+
+Choose a new keyboard or mouse input for this action.
+= Escolha uma tecla ou botão do mouse para esta ação.
+
+Press a key or mouse button. Esc cancels.
+= Pressione uma tecla ou botão. Esc cancela.
+
+Adjust how fast the camera turns when you move the mouse. Go below 1.0 for high-DPI mice.
+= Velocidade de giro da câmera com o mouse. Fique abaixo de 1.0 para mouses de muitos DPI.
+
+Reverse vertical mouse look.
+= Inverter o eixo vertical do mouse.
+
+Reset the controls to their default settings.
+= Restaurar os controles ao padrão.
+
+Adjust controller aim, vibration, and button bindings.
+= Mira, vibração e botões do controle.
+
+Controller: On
+= Controle: sim
+
+Controller: Off
+= Controle: não
+
+Horizontal sensitivity
+= Sensibilidade horizontal
+
+Vertical sensitivity
+= Sensibilidade vertical
+
+Invert look: On
+= Inverter visão: sim
+
+Invert look: Off
+= Inverter visão: não
+
+Stick deadzone
+= Zona morta do analógico
+
+Vibration
+= Vibração
+
+Vibration: Off
+= Vibração: não
+
+Remap buttons
+= Mapear botões
+
+Test vibration
+= Testar vibração
+
+Restore controller defaults
+= Restaurar o controle
+
+Restore default layout
+= Restaurar botões
+
+No controller connected
+= Nenhum controle conectado
+
+Controller
+= Controle
+
+Enable or disable controller input.
+= Ligar ou desligar o controle.
+
+Adjust how fast the right stick turns the camera.
+= Velocidade de giro com o analógico direito.
+
+Adjust how fast the right stick looks up and down.
+= Velocidade vertical com o analógico direito.
+
+Invert look
+= Inverter visão
+
+Reverse vertical camera movement on the right stick.
+= Inverter o eixo vertical do analógico direito.
+
+Set how far a stick must move before it responds.
+= Quanto o analógico precisa mover antes de responder.
+
+Adjust controller rumble strength.
+= Intensidade da vibração.
+
+Choose a controller input for each action.
+= Um botão para cada ação.
+
+Play a short rumble on the connected controller.
+= Vibração curta no controle.
+
+Reset controller settings and bindings.
+= Restaurar ajustes e botões do controle.
+
+Reset controller bindings to the default layout.
+= Restaurar os botões.
+
+Assign a different controller input to this action.
+= Atribuir outro botão a esta ação.
+
+Shows the currently detected controller.
+= Controle detectado.
+
+Testing vibration
+= Testando vibração
+
+Vibration is off
+= A vibração está desligada
+
+Press a button/trigger.
+= Pressione um botão ou gatilho.
+
+or Esc cancels.
+= ou Esc para cancelar.
+
+Default layout restored
+= Botões restaurados
+
+Navigate
+= Mover
+
+Choose
+= Escolher
+
+Assign
+= Atribuir
+
+Button assigned
+= Botão atribuído
+
+Select
+= Escolher
+
+Confirm
+= Confirmar
+
+Use / select
+= Usar / escolher
+
+Resume
+= Retomar
+
+Controller disconnected
+= Controle desconectado
+
+Vibration is unavailable on this controller connection
+= Vibração indisponível nesta conexão
+
+Hit vibration: Off
+= Vibração ao ser atingido: não
+
+Hit vibration: Light
+= Vibração ao ser atingido: leve
+
+Hit vibration: Strong
+= Vibração ao ser atingido: forte
+
+Hit vibration
+= Vibração ao ser atingido
+
+Rumble when you are hurt: Strong follows the damage, Light is a fixed short pulse.
+= Vibração ao ser ferido: «forte» acompanha o dano, «leve» é um pulso curto fixo.
+
+Left stick
+= Analógico esquerdo
+
+Right stick
+= Analógico direito
+
+D-pad up
+= Direcional cima
+
+D-pad down
+= Direcional baixo
+
+D-pad left
+= Direcional esquerda
+
+D-pad right
+= Direcional direita
+
+Sound Effects
+= Efeitos sonoros
+
+Disc Music
+= Música do disco
+
+Spatial audio: Headphones
+= Áudio espacial: fones
+
+Spatial audio: Stereo
+= Áudio espacial: estéreo
+
+Spatial audio
+= Áudio espacial
+
+Adjust the volume of effects, weapons, and menu sounds.
+= Volume de efeitos, armas e menus.
+
+Adjust the volume of the original soundtrack.
+= Volume da trilha sonora original.
+
+Switch between headphone spatial audio and stereo.
+= Áudio espacial para fones ou estéreo.
+
+Audio device could not start
+= Não foi possível iniciar o dispositivo de áudio
+
+Display: Windowed
+= Tela: janela
+
+Display: Borderless fullscreen
+= Tela: cheia sem bordas
+
+Display: Fullscreen
+= Tela: cheia
+
+Resolution
+= Resolução
+
+Rendering: Full resolution
+= Renderização: resolução total
+
+Rendering: Performance
+= Renderização: desempenho
+
+Graphics API
+= API gráfica
+
+Software
+= Software
+
+Field of view
+= Campo de visão
+
+degrees
+= graus
+
+Aspect ratio
+= Proporção de tela
+
+Frame rate
+= Quadros por segundo
+
+Frame rate: Unlimited
+= Quadros por segundo: sem limite
+
+Vertical sync: On
+= Sincronização vertical: sim
+
+Vertical sync: Off
+= Sincronização vertical: não
+
+Antialiasing: Off (GPU only)
+= Antisserrilhado: não (só GPU)
+
+Antialiasing
+= Antisserrilhado
+
+Antialiasing: Off
+= Antisserrilhado: não
+
+Monitor
+= Monitor
+
+Primary display
+= Monitor principal
+
+Texture filtering: Nearest (software)
+= Filtragem: nenhuma (software)
+
+Texture filtering: Bilinear
+= Filtragem: bilinear
+
+Texture filtering: Nearest (original)
+= Filtragem: nenhuma (original)
+
+Performance display: On (F10)
+= Indicador de desempenho: sim (F10)
+
+Performance display: Off (F10)
+= Indicador de desempenho: não (F10)
+
+Crosshair: Off
+= Mira: não
+
+Crosshair: Static
+= Mira: fixa
+
+HD textures: On
+= Texturas HD: sim
+
+HD textures: Off
+= Texturas HD: não
+
+HD textures
+= Texturas HD
+
+HD Texture Pack
+= Pacote de texturas HD
+
+Use ElectronicRave's HD texture pack, placed in the textures folder. Needs a GPU renderer. Off keeps the original textures.
+= Usa as texturas de ElectronicRave em resolução dupla. Selecione «Não» para voltar às originais.
+
+HD textures require DirectX 11, DirectX 12 or Vulkan
+= As texturas HD precisam de DirectX 11, DirectX 12 ou Vulkan
+
+Free look: On
+= Visão livre: sim
+
+Free look: Off
+= Visão livre: não
+
+Free look
+= Visão livre
+
+Look (hold)
+= Olhar (segurar)
+
+Look up and down with the mouse or right stick. Off is the original: hold Look (hold) and use Forward/Back.
+= Olhe para cima e para baixo com o mouse ou o analógico direito. «Não» é o original: segure «Olhar» e use Avançar/Recuar.
+
+Video filter: Original
+= Filtro de vídeo: original
+
+Video filter: HD FMV 2x
+= Filtro de vídeo: HD FMV 2x
+
+Video filter: Smooth
+= Filtro de vídeo: suave
+
+Smooths movie pixels without changing gameplay graphics.
+= Suaviza os pixels dos vídeos sem alterar os gráficos da partida.
+
+CRT filter: Off
+= Filtro CRT: não
+
+CRT filter: Game
+= Filtro CRT: jogo
+
+CRT filter: Map
+= Filtro CRT: mapa
+
+CRT filter: Both
+= Filtro CRT: ambos
+
+CRT filter
+= Filtro CRT
+
+Scanlines and a tube's soft edges over the game, the Auto Mapper or both, like an old TV.
+= Linhas de varredura e as bordas suaves de um tubo sobre o jogo, o mapa ou ambos, como numa TV antiga.
+
+Draw distance: Original
+= Distância de visão: original
+
+Draw distance: Far
+= Distância de visão: longe
+
+Draw distance: Farther
+= Distância de visão: mais longe
+
+Draw distance: Farthest
+= Distância de visão: máxima
+
+Draw distance
+= Distância de visão
+
+How far the levels stay lit before fading to black. Original is the original game's short fade.
+= Até onde as fases ficam iluminadas antes de escurecer. «Original» é o escurecimento curto do jogo original.
+
+Always run: On
+= Correr sempre: sim
+
+Always run: Off
+= Correr sempre: não
+
+Always run
+= Correr sempre
+
+Run without holding Sprint. Holding Sprint then walks instead.
+= Corre sem segurar «Correr». Segurá-lo passa a andar.
+
+Enemy flinching: Original
+= Recuo dos inimigos: original
+
+Enemy flinching: Reduced
+= Recuo dos inimigos: reduzido
+
+Enemy flinching
+= Recuo dos inimigos
+
+Reduced: enemies flinch on one hit in four instead of every hit, so steady fire can't keep them stunned. Damage is unchanged.
+= «Reduzido»: os inimigos recuam em um de cada quatro tiros, em vez de todos, e o fogo contínuo não os paralisa. O dano não muda.
+
+Mouse 4
+= Botão 4
+
+Mouse 5
+= Botão 5
+
+Wheel up
+= Roda para cima
+
+Wheel down
+= Roda para baixo
+
+Restart Mission
+= Reiniciar missão
+
+Start this mission again from its entrance, with the equipment you brought into it.
+= Recomece esta missão desde a entrada, com o equipamento que você tinha ao entrar.
+
+Scroll the briefing with Up/Down or the mouse wheel.
+= Role o briefing com Cima/Baixo ou a roda do mouse.
+
+Record replays: On
+= Gravar replays: sim
+
+Record replays: Off
+= Gravar replays: não
+
+Record replays
+= Gravar replays
+
+Delete Replay
+= Apagar replay
+
+Delete All Replays
+= Apagar todos os replays
+
+Record each mission and Survival run to watch later from this page. Off saves disk space.
+= Grava cada missão e partida de Sobrevivência para ver depois nesta página. «Não» economiza espaço em disco.
+
+Delete this replay for good. Its screenshots are kept.
+= Apaga este replay para sempre. As capturas ficam.
+
+Keep this replay.
+= Manter este replay.
+
+Delete every replay for good. Screenshots are kept.
+= Apaga todos os replays para sempre. As capturas ficam.
+
+Keep your replays.
+= Manter seus replays.
+
+Replay deleted
+= Replay apagado
+
+All replays deleted
+= Todos os replays apagados
+
+The replay could not be deleted
+= Não foi possível apagar o replay
+
+Weapon switch: Original
+= Troca de arma: original
+
+Weapon switch: Fast
+= Troca de arma: rápida
+
+Weapon switch
+= Troca de arma
+
+Level fades: On
+= Transições de fase: sim
+
+Level fades: Off
+= Transições de fase: não
+
+Level fades
+= Transições de fase
+
+Bullet range: Original
+= Alcance dos tiros: original
+
+Bullet range: Match draw distance
+= Alcance dos tiros: igual à distância de visão
+
+Original: your shots stop hitting at the original fade distance. Match draw distance: they reach as far as you can see. Off in online co-op.
+= Original: seus tiros deixam de acertar na distância original de escurecimento. Igual à distância de visão: alcançam tão longe quanto você enxerga. Desativado no cooperativo online.
+
+Reload: Original
+= Recarga: original
+
+Reload: Keep rounds
+= Recarga: manter balas
+
+Original: reloading early throws away the rounds left in the clip. Keep rounds: they stay, and the clip is topped up.
+= Original: recarregar antes da hora joga fora as balas que restam no carregador. Manter balas: elas ficam e o carregador é completado.
+
+Original lowers the gun out of view and raises the next one, as the original. Fast swaps at once.
+= «Original» abaixa a arma para fora da tela e sobe a próxima, como no original. «Rápida» troca na hora.
+
+Fade in as a level starts, and turn round in the lift as it fades out at the exit. Off loads at once.
+= Transição ao começar a fase e giro no elevador enquanto escurece na saída. «Não» carrega na hora.
+
+Brightness
+= Brilho
+
+# (original)
+= # (original)
+
+Contrast
+= Contraste
+
+Gamma
+= Gama
+
+Highlights
+= Luzes
+
+Midtones
+= Tons médios
+
+Shadows
+= Sombras
+
+HUD opacity
+= Opacidade da interface
+
+OK
+= OK
+
+Stretch or soften the difference between dark and light. 0 is the original.
+= Acentua ou suaviza a diferença entre escuro e claro. 0 é o original.
+
+Lift or deepen the middle of the range without touching black and white. 0 is the original.
+= Clareia ou escurece o meio da faixa sem mexer no preto e no branco. 0 é o original.
+
+Brighten or dim the lightest parts. 0 is the original.
+= Clareia ou reduz as partes mais claras. 0 é o original.
+
+Brighten or dim the middle shades. 0 is the original.
+= Clareia ou reduz os tons médios. 0 é o original.
+
+Lift or deepen the darkest parts. 0 is the original.
+= Clareia ou escurece as partes mais escuras. 0 é o original.
+
+Make the health, ammunition and tracker displays see-through, so the game shows behind them. Helps against OLED burn-in. 100% is the original.
+= Deixa a saúde, a munição e o rastreador transparentes, para ver o jogo atrás deles. Ajuda contra marcas em telas OLED. 100% é o original.
+
+Keep these settings and return to Display.
+= Manter estes ajustes e voltar à Tela.
+
+Brightness, contrast, gamma, highlights, midtones and shadows, with the game shown live as you change them.
+= Brilho, contraste, gama, luzes, tons médios e sombras, com o jogo visível ao vivo enquanto você muda.
+
+Make the levels lighter or darker. 5 is the original; the HUD stays as it is.
+= Clareia ou escurece as fases. 5 é o original; a interface não muda.
+
+Reload
+= Recarregar
+
+Crosshair: Reactive
+= Mira: dinâmica
+
+Crosshair
+= Mira
+
+Damage flash: On
+= Flash de dano: sim
+
+Damage flash: Off
+= Flash de dano: não
+
+Damage flash
+= Flash de dano
+
+Flash the edges of the screen red when you are hurt. Off keeps the original look.
+= As bordas da tela ficam vermelhas quando você leva dano. «Não» mantém o visual original.
+
+Display
+= Tela
+
+Switch between windowed, borderless fullscreen, and fullscreen.
+= Janela, tela cheia sem bordas ou tela cheia.
+
+Choose the game's display resolution.
+= Resolução do jogo.
+
+Rendering
+= Renderização
+
+Choose full-resolution rendering or reduce rendering cost in Performance mode.
+= Resolução total, ou renderização leve no modo desempenho.
+
+Choose a renderer. Restart the game to apply the change.
+= Escolha o renderizador. Vale ao reiniciar.
+
+Adjust how much of the world is visible. HUD size stays the same.
+= Quanto do mundo aparece. O tamanho da interface não muda.
+
+Choose the shape of the gameplay area.
+= Formato da área de jogo.
+
+Set a maximum frame rate or allow unlimited FPS.
+= Limite de quadros, ou sem limite.
+
+Vertical sync
+= Sincronização vertical
+
+Sync presentation to the monitor to reduce tearing.
+= Sincronizar com o monitor para evitar cortes na imagem.
+
+Smooth geometry edges with MSAA on a GPU renderer.
+= Suavizar bordas com MSAA (GPU).
+
+Choose which monitor displays the game.
+= Monitor do jogo.
+
+Texture filtering
+= Filtragem de texturas
+
+Choose sharp original pixels or smoother bilinear textures.
+= Pixels nítidos originais ou texturas suavizadas.
+
+Performance display
+= Indicador de desempenho
+
+Show or hide FPS and frame time. You can also press F10.
+= Mostrar os quadros por segundo. Também com F10.
+
+Reactive: a crosshair for each weapon that opens as you fire and move and turns red on a target.
+= Dinâmica: uma mira para cada arma que abre ao atirar e se mover e fica vermelha sobre um alvo.
+
+Bilinear filtering requires DirectX 11, DirectX 12 or Vulkan
+= A filtragem bilinear precisa de DirectX 11, DirectX 12 ou Vulkan
+
+MSAA requires DirectX 11, DirectX 12 or Vulkan
+= O MSAA precisa de DirectX 11, DirectX 12 ou Vulkan
+
+Restart the game to apply the graphics API.
+= Reinicie o jogo para trocar a API gráfica.
+
+Display mode unavailable. Using borderless fullscreen.
+= Modo indisponível. Usando tela cheia sem bordas.
+
+Auto
+= Auto
+
+No
+= Não
+
+Yes
+= Sim
+
+Slot
+= Espaço
+
+- Empty
+= - vazio
+
+- Level
+= - fase
+
+Empty
+= Vazio
+
+This slot is empty.
+= Este espaço está vazio.
+
+No valid progress save is available.
+= Não há nenhum save válido.
+
+Could not save to this slot.
+= Não foi possível salvar aqui.
+
+Load campaign progress and equipment from this slot.
+= Carregar progresso e equipamento deste espaço.
+
+Save the next mission and your carried equipment to this slot.
+= Salvar a próxima missão e o equipamento aqui.
+
+Replace the current mission and choose a difficulty for a new campaign.
+= Abandonar a partida e escolher a dificuldade de uma campanha nova.
+
+Keep your current campaign.
+= Continuar a campanha atual.
+
+Restart this mission from its entrance.
+= Recomeçar esta missão desde a entrada.
+
+Keep playing from your current position.
+= Continuar de onde você está.
+
+Close the game. Progress since your last save will be lost.
+= Fechar o jogo. O que foi jogado desde o último save será perdido.
+
+Cancel and return to the previous screen.
+= Cancelar e voltar.
+
+Close the map and return to the game.
+= Fechar o mapa e voltar ao jogo.
+
+Eggs
+= Ovos
+
+Facehuggers
+= Facehuggers
+
+Chestbursters
+= Chestbursters
+
+Bambi aliens
+= Aliens bambi
+
+Warriors
+= Guerreiros
+
+Queen
+= Rainha
+
+Ceiling aliens
+= Aliens do teto
+
+Colonists
+= Colonos
+
+Guards
+= Guardas
+
+Soldiers
+= Soldados
+
+Synthetics
+= Sintéticos
+
+Handlers
+= Domadores
+
+Explosive barrels
+= Barris explosivos
+
+Crates
+= Caixas
+
+Reinforced barricades
+= Barricadas reforçadas
+
+Control panels
+= Painéis de controle
+
+Doors unlocked
+= Portas abertas
+
+Lifts activated
+= Elevadores ativados
+
+ID tags
+= Placas de identificação
+
+Objective type
+= Tipo de objetivo
+
+Complete the mission objectives and reach the extraction point.
+= Cumpra os objetivos e chegue ao ponto de extração.
+
+Mission objectives incomplete — press B
+= Objetivos incompletos – pressione B
+
+Extraction complete
+= Extração concluída
+
+Seismic charges
+= Cargas sísmicas
+
+Battery
+= Bateria
+
+Night vision goggles
+= Óculos de visão noturna
+
+9mm ammunition clip
+= Carregador de 9 mm
+
+Shotgun cartridges
+= Cartuchos de espingarda
+
+Pulse rifle clip
+= Carregador do rifle de pulso
+
+Grenades
+= Granadas
+
+Flamethrower fuel
+= Combustível do lança-chamas
+
+Flamethower fuel
+= Combustível do lança-chamas
+
+Smartgun ammunition
+= Munição da smartgun
+
+Identity tag
+= Placa de identificação
+
+Hypo pack
+= Kit hipodérmico
+
+Hypo Pack
+= Kit hipodérmico
+
+Acid vest
+= Colete antiácido
+
+Body suit
+= Traje protetor
+
+Medikit
+= Kit médico
+
+MediKit
+= Kit médico
+
+DermPatch
+= Adesivo dérmico
+
+Boots
+= Botas
+
+Protective boots
+= Botas protetoras
+
+Adrenaline
+= Adrenalina
+
+Adreneline burst
+= Descarga de adrenalina
+
+Shoulder lamp
+= Lanterna de ombro
+
+Shoulder Lamp
+= Lanterna de ombro
+
+Night Vision
+= Visão noturna
+
+Item
+= Item
+
+none
+= nenhum
+
+Steam valve closed
+= Válvula de vapor fechada
+
+Flame jet shut down
+= Jato de chamas desligado
+
+Invalid level action
+= Ação inválida
+
+Power or another switch is required
+= É preciso energia ou outro interruptor
+
+Battery required
+= É preciso uma bateria
+
+Panel already activated
+= Painel já ativado
+
+Lift requires another switch
+= O elevador precisa de outro interruptor
+
+This level mechanism is not integrated yet
+= Este mecanismo ainda não funciona
+
+No action linked to this panel
+= Este painel não controla nada
+
+Panel activated
+= Painel ativado
+
+Panel inactive
+= Painel inativo
+
+Door activated
+= Porta aberta
+
+Door powered up
+= Porta com energia
+
+Door locked
+= Porta trancada
+
+Lift activated
+= Elevador ativado
+
+Activate the linked power or battery panel
+= Ative o painel de energia ou bateria ligado a ela
+
+Shoulder lamp recharged.
+= Lanterna de ombro recarregada.
+
+No shoulder lamp collected.
+= Você não tem a lanterna de ombro.
+
+Auto Mapper not collected in this level
+= Você não tem o automapa nesta fase
+
+No ammo available
+= Sem munição
+
+rounds available
+= balas
+
+No pulse rifle grenades
+= Sem granadas do rifle de pulso
+
+No seismic charges
+= Sem cargas sísmicas
+
+Lethal surface
+= Piso mortal
+
+Molten surface damage
+= Dano de metal derretido
+
+Corrosive surface damage
+= Dano de ácido
+
+Restarted
+= Reiniciado
+
+Resumed gameplay
+= Jogo retomado
+
+Achievement unlocked
+= Conquista desbloqueada
+
+ALARM
+= ALARME
+
+Enter: mission assessment
+= Enter: relatório da missão
+
+Mission brief
+= Briefing
+
+Incoming data transfer ...
+= Recebendo dados ...
+
+Reveal briefing
+= Mostrar briefing
+
+Hit Enter to Continue...
+= Pressione Enter para continuar...
+
+Loading data
+= Carregando dados
+
+Game Over
+= Fim de jogo
+
+Health
+= Saúde
+
+Armor
+= Armadura
+
+RELOADING
+= RECARREGANDO
+
+Live enemies
+= Inimigos vivos
+
+TWO QUEENS DOWN - SUPPLIES DROPPED
+= DUAS RAINHAS ABATIDAS - SUPRIMENTOS LANÇADOS
+
+THE QUEEN DESCENDS FROM HER THRONE.
+= A RAINHA DESCE DO TRONO.
+
+THE QUEEN IS AGITATED.
+= A RAINHA ESTÁ AGITADA.
+
+THE QUEEN IS LIVID.
+= A RAINHA ESTÁ FURIOSA.
+
+THE QUEEN IS NOT PLEASED.
+= A RAINHA NÃO ESTÁ CONTENTE.
+
+Overrun
+= Dominado
+
+Could not save Survival run history.
+= Não foi possível salvar o histórico.
+
+LAST LIFE
+= ÚLTIMA VIDA
+
+QUEEN'S REVENGE!
+= A VINGANÇA DA RAINHA!
+
+LEVEL CLEARED
+= FASE LIMPA
+
+ALL FIVE QUEENS DEFEATED
+= AS CINCO RAINHAS FORAM DERROTADAS
+
+EVERY WAVE SURVIVED
+= TODAS AS ONDAS SUPERADAS
+
+THE QUEEN IS DEAD
+= A RAINHA ESTÁ MORTA
+
+(UNSCORED)
+= (SEM PONTOS)
+
+Score
+= Pontos
+
+Kills
+= Abates
+
+Time
+= Tempo
+
+Accuracy
+= Precisão
+
+Once Egg Chambers is clear - every alien, every tag - its exit elevator takes the squad down to the Queen's Lair. A Smartgun waits there. Kill the Queen.
+= Quando as Câmaras de ovos estiverem limpas – todos os aliens, todas as placas –, o elevador de saída leva o esquadrão ao Covil da Rainha. Uma smartgun espera lá. Mate a Rainha.
+
+QUEEN'S LAIR - TAKE THE SMARTGUN AND LET RIP
+= COVIL DA RAINHA - PEGUE A SMARTGUN E ATIRE
+
+CREW ARCHIVES
+= ARQUIVOS DA TRIPULAÇÃO
+
+QUARANTINE LOCKERS
+= ARMÁRIOS DE QUARENTENA
+
+RELAY CONTROL
+= CONTROLE DE RELÉS
+
+COOLANT MONITORING
+= MONITORAMENTO DO REFRIGERANTE
+
+DEPARTURE LOUNGE
+= SALÃO DE EMBARQUE
+
+SHUTTLE SECURITY
+= SEGURANÇA DO ÔNIBUS ESPACIAL
+
+RECOVER ALL ID TAGS FIRST
+= PRIMEIRO RECUPERE TODAS AS PLACAS
+
+CLEAR THE DECK FIRST
+= PRIMEIRO LIMPE O CONVÉS
+
+DEFEAT THE QUEEN BEFORE BOARDING
+= DERROTE A RAINHA ANTES DE EMBARCAR
+
+CREW ID TAG RECOVERED
+= PLACA RECUPERADA
+
+RECOVER THIS AREA'S ID TAGS FIRST
+= PRIMEIRO RECUPERE AS PLACAS DESTA ÁREA
+
+CLEAR THIS AREA FIRST
+= PRIMEIRO LIMPE ESTA ÁREA
+
+REVIVING HANDLER
+= REANIMANDO O DOMADOR
+
+HANDLER
+= DOMADOR
+
+IS BACK ON THEIR FEET
+= VOLTOU A FICAR DE PÉ
+
+- ACCESS GRANTED
+= - ACESSO LIBERADO
+
+ACCESS GRANTED
+= ACESSO LIBERADO
+
+THE QUEEN IS DEAD - EXTRACTION INBOUND
+= A RAINHA ESTÁ MORTA - EXTRAÇÃO A CAMINHO
+
+EXTERMINATION COMPLETE - SHUTTLE AWAY
+= EXTERMÍNIO CONCLUÍDO - ÔNIBUS ESPACIAL PARTIU
+
+KILL THE QUEEN
+= MATE A RAINHA
+
+TAKE THE SMARTGUN - THEN KILL THE QUEEN
+= PEGUE A SMARTGUN - DEPOIS MATE A RAINHA
+
+DECK CLEAR - THE EXIT ELEVATOR TO THE QUEEN'S LAIR
+= CONVÉS LIMPO - VÁ AO ELEVADOR DO COVIL DA RAINHA
+
+DECK CLEAR - TO THE EXIT ELEVATOR
+= CONVÉS LIMPO - VÁ AO ELEVADOR DE SAÍDA
+
+AREA TAGS RECOVERED - ON TO THE ELEVATOR
+= PLACAS DA ÁREA RECUPERADAS - VÁ AO ELEVADOR
+
+(THIS AREA)
+= (ESTA ÁREA)
+
+FACE THE ELEVATOR WALL, USE: BACK TO
+= DE FRENTE PARA A PAREDE DO ELEVADOR, USAR: VOLTAR PARA
+
+USE: OPEN
+= USAR: ABRIR
+
+ID TAG INSIDE: SHOOT THE CRATE OPEN
+= PLACA DENTRO: ATIRE NA CAIXA
+
+ID TAG INSIDE: SHOOT THE LOCKER OPEN
+= PLACA DENTRO: ATIRE NO ARMÁRIO
+
+USE: SEARCH BOX
+= USAR: REVISTAR A CAIXA
+
+USE: SEARCH LOCKER
+= USAR: REVISTAR O ARMÁRIO
+
+USE: TAKE TAG
+= USAR: PEGAR A PLACA
+
+DOWN - HOLD USE TO REVIVE
+= CAÍDO - SEGURE USAR PARA REANIMAR
+
+DEFEAT THE QUEEN
+= DERROTE A RAINHA
+
+Photo mode
+= Modo foto
+
+PHOTO MODE - Press H to hide guides, Enter to capture
+= MODO FOTO - H oculta as guias, Enter tira a foto
+
+Photo saved
+= Foto salva
+
+Could not save screenshot
+= Não foi possível salvar a captura
+
+- Paused (click to capture mouse)
+= - Pausado (clique para capturar o mouse)
+
+REPLAY PAUSED   Space: resume   P: photo mode   Esc: exit
+= REPLAY PAUSADO   Espaço: continuar   P: modo foto   Esc: sair
+
+REPLAY   Space: pause   P: photo mode   Esc: exit
+= REPLAY   Espaço: pausar   P: modo foto   Esc: sair
+
+Roll
+= Giro
+
+Speed
+= Velocidade
+
+Filter
+= Filtro
+
+Torch
+= Lanterna
+
+Grid
+= Grade
+
+Off
+= Não
+
+Thirds
+= Terços
+
+Depth of field
+= Profundidade de campo
+
+Depth of field: Off
+= Profundidade de campo: não
+
+Focus: centre of frame
+= Foco: centro
+
+Capture
+= Foto
+
+Camera Speed
+= Velocidade da câmera
+
+Grid: Off
+= Grade: não
+
+Grid: Rule of Thirds
+= Grade: regra dos terços
+
+Grid: Crosshair & Frame
+= Grade: cruz e moldura
+
+Studio Fill Light: ON
+= Luz de preenchimento: SIM
+
+Studio Fill Light: OFF
+= Luz de preenchimento: NÃO
+
+Camera Roll Reset
+= Giro da câmera restaurado
+
+Reset roll
+= Restaurar giro
+
+Normal
+= Normal
+
+Noir (B&W)
+= Noir (P&B)
+
+Motion Tracker (Phosphor)
+= Detector de movimento (fósforo)
+
+Surveillance (CCTV)
+= Vigilância (câmera)
+
+Hive Amber
+= Âmbar da colmeia
+
+Sepia
+= Sépia
+
+Predator Tint
+= Tom Predador
+
+Noir
+= Noir
+
+Phosphor
+= Fósforo
+
+CCTV
+= Câmera
+
+Sticks Fly / Look
+= Analógicos: voar / olhar
+
+Down / Up
+= Baixo / cima
+
+WASD Fly   Space/C Up/Down   Z/X Roll   R Reset   [ ] Zoom
+= WASD voar   Espaço/C cima/baixo   Z/X giro   R restaurar   [ ] zoom
+
+F Filter   G Grid   L Torch   . Step   , / DOF   Alt Mouse slider
+= F filtro   G grade   L lanterna   . passo   , / profundidade   Alt controle com o mouse
+
+H Hide UI   Enter Capture   Esc Exit
+= H ocultar   Enter foto   Esc sair
+
+Acid Skull
+= Caveira do ácido
+
+Crippled Skull
+= Caveira do aleijado
+
+Broken Visor Skull
+= Caveira do visor quebrado
+
+Gun Malfunction Skull
+= Caveira da arma emperrada
+
+Exoskeleton Upgrade Skull
+= Caveira do exoesqueleto
+
+Trigger Finger Skull
+= Caveira do gatilho rápido
+
+Electric Boots Skull
+= Caveira das botas elétricas
+
+Infinite Ammo Skull
+= Caveira da munição infinita
+
+Honey, I Shrunk The Kids Skull
+= Caveira «Querida, Encolhi as Crianças»
+
+Rocket Man Skull
+= Caveira do homem-foguete
+
+Last Stand Skull
+= Caveira da última resistência
+
+No Resupply Skull
+= Caveira sem suprimentos
+
+Swarm Skull
+= Caveira do enxame
+
+Chain Reaction Skull
+= Caveira da reação em cadeia
+
+Facehugger Party Skull
+= Caveira da festa de facehuggers
+
+Lucky Dip Skull
+= Caveira do sorteio
+
+Game Over, Man! Skull
+= Caveira «Game Over, Cara!»
+
+Enemy acid deals twice the damage.
+= O ácido inimigo causa o dobro de dano.
+
+Walk and sprint 25% slower.
+= Andar e correr 25% mais devagar.
+
+Hides the gameplay HUD.
+= Esconde a interface do jogo.
+
+Firing uses twice the normal ammo.
+= Atirar gasta o dobro de munição.
+
+Xenos, the Queen, synths and humans have 25% more health.
+= Xenos, a Rainha, sintéticos e humanos têm 25% mais saúde.
+
+Fire twice as fast.
+= Atire duas vezes mais rápido.
+
+Walk and sprint twice as fast.
+= Ande e corra duas vezes mais rápido.
+
+Infinite ammo, charges and grenades.
+= Munição, cargas e granadas infinitas.
+
+Some enemies look half-size or double-size. Hitboxes stay the same.
+= Alguns inimigos parecem ter metade ou o dobro do tamanho. As áreas de acerto não mudam.
+
+Every gun fires grenades using its own ammo.
+= Todas as armas disparam granadas usando a própria munição.
+
+You have one life for the entire run.
+= Uma única vida para a partida toda.
+
+Fixed caches start stocked and never refill. Enemy loot still drops.
+= Os depósitos começam cheios e nunca se reabastecem. Os inimigos ainda largam itens.
+
+25% more Xenos per wave. The active enemy limit stays the same.
+= 25% mais xenos por onda. O limite de inimigos ativos não muda.
+
+Barrels and grenade kills have a 50% chance to trigger a second blast.
+= Barris e abates com granada têm 50% de chance de causar outra explosão.
+
+Some Xenos are replaced by facehuggers each wave.
+= A cada onda, alguns xenos viram facehuggers.
+
+Each wave equips a random weapon you own and gives you ammo for it.
+= A cada onda você recebe uma arma sua aleatória e munição para ela.
+
+Enemies deal double damage. Scores 20x with Exoskeleton Upgrade.
+= Os inimigos causam o dobro de dano. Pontos x20 com a caveira do exoesqueleto.
+
+Hicks would approve...
+= O Hicks aprovaria...
+
+Relight my Fire...
+= Reacenda meu fogo...
+
+10x24mm caseless action.
+= 10x24 mm sem estojo.
+
+Time for Payback!
+= Hora da revanche!
+
+This thing is crap!
+= Essa coisa é uma porcaria!
+
+Eat that!
+= Toma essa!
+
+Let it burn!
+= Deixa queimar!
+
+Colonial Marines' finest!
+= O melhor dos Fuzileiros Coloniais!
+
+There's nothing left of 'em!
+= Não sobrou nada deles!
+
+Nothing can phase me!
+= Nada me detém!
+
+Tough as old boots!
+= Duro na queda!
+
+I'll never get that time back...
+= Esse tempo não volta mais...
+
+Red... or white gloop mist
+= Névoa vermelha... ou branca
+
+Green mush everywhere!
+= Gosma verde por toda parte!
+
+Well done you.
+= Muito bem.
+
+Hold the line!
+= Segurem a linha!
+
+Hive cleaned out.
+= Colmeia limpa.
+
+Into the furnace.
+= Para o forno.
+
+Forged in acid.
+= Forjado no ácido.
+
+Nobody home...
+= Ninguém em casa...
+
+Scrap the lot of 'em!
+= Mande tudo para o ferro-velho!
+
+Not a scratch.
+= Nem um arranhão.
+
+Tour of duty.
+= Missão cumprida.
+
+Skull and bones.
+= Caveira e ossos.
+
+Last Marine standing.
+= O último fuzileiro de pé.
+
+Better together.
+= Melhor juntos.
+
+Bug stomper.
+= Esmaga-bichos.
+
+Collect the Shotgun in Section 1 Level 1: Entrance
+= Pegue a espingarda: seção 1, fase 1 (Entrada)
+
+Collect the Flamethrower in Section 1 Level 2: Outer Complex
+= Pegue o lança-chamas: seção 1, fase 2 (Complexo externo)
+
+Collect the Pulse Rifle in Section 1 Level 4: Medical Lab
+= Pegue o rifle de pulso: seção 1, fase 4 (Laboratório médico)
+
+Collect the Smartgun in Section 2 Level 4: Leadworks
+= Pegue a smartgun: seção 2, fase 4 (Fundição de chumbo)
+
+Kill 50 enemies with the Pistol (resets upon death)
+= Mate 50 inimigos com a pistola (zera ao morrer)
+
+Kill 100 enemies with the Shotgun (resets upon death)
+= Mate 100 inimigos com a espingarda (zera ao morrer)
+
+Kill 75 enemies with the Flamethrower (resets upon death)
+= Mate 75 inimigos com o lança-chamas (zera ao morrer)
+
+Kill 200 enemies with the Pulse Rifle (resets upon death)
+= Mate 200 inimigos com o rifle de pulso (zera ao morrer)
+
+Kill 150 enemies with the Smartgun (resets upon death)
+= Mate 150 inimigos com a smartgun (zera ao morrer)
+
+Reach 400 health or more
+= Chegue a 400 de saúde ou mais
+
+Reach 200 armour
+= Chegue a 200 de armadura
+
+Kill 10 Xenomorph Warriors with the Pistol (resets upon death)
+= Mate 10 guerreiros xenomorfos com a pistola (zera ao morrer)
+
+Kill 15 Company Soldiers, Synthetics or Handlers with the Shotgun (resets upon death)
+= Mate 15 soldados, sintéticos ou domadores da Companhia com a espingarda (zera ao morrer)
+
+Kill 30 Facehuggers or Chestbursters with the Smartgun (resets upon death)
+= Mate 30 facehuggers ou chestbursters com a smartgun (zera ao morrer)
+
+Finish off an Alien Queen using the Pistol
+= Acabe com uma Rainha alien usando a pistola
+
+Survive 5 waves in the Colony Hive
+= Sobreviva a 5 ondas na Colmeia da colônia
+
+Win the Colony Hive: all 10 waves and the Queen
+= Vença na Colmeia da colônia: 10 ondas e a Rainha
+
+Survive 5 waves in the Foundry Lair
+= Sobreviva a 5 ondas no Covil da fundição
+
+Win the Foundry Lair: all 10 waves and the Queen
+= Vença no Covil da fundição: 10 ondas e a Rainha
+
+Survive 5 waves in the Derelict Lair
+= Sobreviva a 5 ondas no Covil da carcaça
+
+Win the Derelict Lair: all 10 waves and the Queen
+= Vença no Covil da carcaça: 10 ondas e a Rainha
+
+Win a Survival arena without losing a life
+= Vença uma arena sem perder nenhuma vida
+
+Win all three Survival arenas
+= Vença as três arenas
+
+Win a Survival arena with 3 or more score-multiplying skulls on
+= Vença uma arena com 3 ou mais caveiras de pontuação
+
+Win a Survival arena with the Last Stand Skull on
+= Vença uma arena com a caveira da última resistência
+
+Win a Survival arena in online co-op (not yet available)
+= Vença uma arena no cooperativo online (ainda indisponível)
+
+Kill 250 enemies in one Survival run
+= Mate 250 inimigos em uma partida
+
+Start game
+= Iniciar
+
+Load game
+= Carregar
+
+Display credits
+= Créditos
+
+Camera sway
+= Balanço da câmera
+
+Enter password
+= Senha
+
+Controller options
+= Opções do controle
+
+Music volume
+= Volume da música
+
+Sound effects volume
+= Volume dos efeitos
+
+Video Mode
+= Modo de vídeo
+
+Secrets:
+= Segredos:
+
+Mission:
+= Missão:
+
+Aliens:
+= Aliens:
+
+Game Saved
+= Jogo salvo
+
+SELECT CONTROL METHOD
+= ESCOLHA OS CONTROLES
+
+EXIT GAME
+= SAIR DO JOGO
+
+CDDA VOLUME
+= VOLUME DA MÚSICA
+
+SFX VOLUME
+= VOLUME DOS EFEITOS
+
+ARE YOU SURE ?
+= TEM CERTEZA?
+
+* Loading data *
+= * Carregando *
+
+Music
+= Música
+
+SFX
+= Efeitos
+
+Quit
+= Sair
+
+Accept
+= Aceitar
+
+Delete
+= Apagar
+
+NO
+= NÃO
+
+YES
+= SIM
+
+None
+= Nenhum
+
+Entrance
+= Entrada
+
+Outer Complex
+= Complexo externo
+
+Recreation Rooms
+= Salas de recreação
+
+Medical Lab
+= Laboratório médico
+
+Garage
+= Garagem
+
+Atmosphere Processor
+= Processador atmosférico
+
+Atmosphere Basement
+= Subsolo atmosférico
+
+Atmosphere Sub-level
+= Subnível atmosférico
+
+Queen's Lair
+= Covil da Rainha
+
+Queen's Lair 1
+= Covil da Rainha 1
+
+Queen's Lair 2
+= Covil da Rainha 2
+
+Queen's Lair 3
+= Covil da Rainha 3
+
+Ammunition Dump
+= Depósito de munição
+
+Ammunition Dump 2
+= Depósito de munição 2
+
+Ammunition Dump 3
+= Depósito de munição 3
+
+Security Catwalks
+= Passarelas de segurança
+
+Living Quarters
+= Alojamentos
+
+Canteen
+= Cantina
+
+Meeting Tower
+= Torre de reuniões
+
+Leadworks
+= Fundição de chumbo
+
+Mining and Smelting
+= Mineração e fundição
+
+Furnace Controls
+= Controle dos fornos
+
+Lead Mould
+= Molde de chumbo
+
+Tunnels and Ducts
+= Túneis e dutos
+
+Tunnels and Ducts 1
+= Túneis e dutos 1
+
+Tunnels and Ducts 2
+= Túneis e dutos 2
+
+Tunnels
+= Túneis
+
+Canyons and Catacombs
+= Cânions e catacumbas
+
+Secrets
+= Segredos
+
+Drop Lifts
+= Elevadores de carga
+
+Egg Chambers
+= Câmaras de ovos
+
+Inorganics 1
+= Inorgânicos 1
+
+Inorganics 2
+= Inorgânicos 2
+
+Pilot's Chamber
+= Cabine do piloto
+
+Pilots chambers 1
+= Cabine do piloto 1
+
+Pilots chambers 2
+= Cabine do piloto 2
+
+Pilots chambers 3
+= Cabine do piloto 3
+
+Pilots chambers 4
+= Cabine do piloto 4
+
+Pilots chambers 5
+= Cabine do piloto 5
+
+Inorganics
+= Inorgânicos 1
+
+Drop lifts
+= Elevadores de carga
+
+Egg chambers
+= Câmaras de ovos
+
+Canyons and catacombs
+= Cânions e catacumbas
+
+Lead mould
+= Molde de chumbo
+
+Furnace controls
+= Controle dos fornos
+
+Tunnels and ducts 1
+= Túneis e dutos 1
+
+Tunnels and ducts 2
+= Túneis e dutos 2
+
+Meeting tower
+= Torre de reuniões
+
+Living quarters
+= Alojamentos
+
+Atmosphere basement
+= Subsolo atmosférico
+
+Security catwalks
+= Passarelas de segurança
+
+Atmosphere processor
+= Processador atmosférico
+
+Ammunition dump 3
+= Depósito de munição 3
+
+Ammunition dump 2
+= Depósito de munição 2
+
+Ammunition dump
+= Depósito de munição
+
+Med. lab
+= Laboratório médico
+
+Recreation rooms
+= Salas de recreação
+
+Outer complex
+= Complexo externo
+
+Queens lair
+= Covil da Rainha
+
+Queen's lair
+= Covil da Rainha
+
+Medical Laboratory
+= Laboratório médico
+
+Living Area
+= Alojamentos
+
+Droplifts
+= Elevadores de carga
+
+Atmosphere Sub-Basement
+= Subsolo atmosférico
+
+Tunnels.
+= Túneis
+
+Ammunition Dump 1
+= Depósito de munição
+
+Colony Hive
+= Colmeia da colônia
+
+Foundry Lair
+= Covil da fundição
+
+Derelict Lair
+= Covil da carcaça
+
+Acid Reign
+= Reino do ácido
+
+Raging Terror
+= Terror furioso
+
+Xenomania
+= Xenomania
+
+Complete Section 1 Level 1: Entrance
+= Conclua a seção 1, fase 1: Entrada
+
+Complete Section 1 Level 1 (Entrance) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 1 (Entrada) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 1 (Entrance) on Acid Reign difficulty
+= Conclua a seção 1, fase 1 (Entrada) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 1 (Entrance) on Raging Terror difficulty
+= Conclua a seção 1, fase 1 (Entrada) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 1 (Entrance) on Xenomania difficulty
+= Conclua a seção 1, fase 1 (Entrada) na dificuldade «Xenomania»
+
+Complete Section 1 Level 2: Outer Complex
+= Conclua a seção 1, fase 2: Complexo externo
+
+Complete Section 1 Level 2 (Outer Complex) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 2 (Complexo externo) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 2 (Outer Complex) on Acid Reign difficulty
+= Conclua a seção 1, fase 2 (Complexo externo) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 2 (Outer Complex) on Raging Terror difficulty
+= Conclua a seção 1, fase 2 (Complexo externo) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 2 (Outer Complex) on Xenomania difficulty
+= Conclua a seção 1, fase 2 (Complexo externo) na dificuldade «Xenomania»
+
+Complete Section 1 Level 3: Recreation Rooms
+= Conclua a seção 1, fase 3: Salas de recreação
+
+Complete Section 1 Level 3 (Recreation Rooms) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 3 (Salas de recreação) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 3 (Recreation Rooms) on Acid Reign difficulty
+= Conclua a seção 1, fase 3 (Salas de recreação) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 3 (Recreation Rooms) on Raging Terror difficulty
+= Conclua a seção 1, fase 3 (Salas de recreação) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 3 (Recreation Rooms) on Xenomania difficulty
+= Conclua a seção 1, fase 3 (Salas de recreação) na dificuldade «Xenomania»
+
+Complete Section 1 Level 4: Medical Lab
+= Conclua a seção 1, fase 4: Laboratório médico
+
+Complete Section 1 Level 4 (Medical Lab) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 4 (Laboratório médico) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 4 (Medical Lab) on Acid Reign difficulty
+= Conclua a seção 1, fase 4 (Laboratório médico) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 4 (Medical Lab) on Raging Terror difficulty
+= Conclua a seção 1, fase 4 (Laboratório médico) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 4 (Medical Lab) on Xenomania difficulty
+= Conclua a seção 1, fase 4 (Laboratório médico) na dificuldade «Xenomania»
+
+Complete Section 1 Level 5: Garage
+= Conclua a seção 1, fase 5: Garagem
+
+Complete Section 1 Level 5 (Garage) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 5 (Garagem) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 5 (Garage) on Acid Reign difficulty
+= Conclua a seção 1, fase 5 (Garagem) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 5 (Garage) on Raging Terror difficulty
+= Conclua a seção 1, fase 5 (Garagem) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 5 (Garage) on Xenomania difficulty
+= Conclua a seção 1, fase 5 (Garagem) na dificuldade «Xenomania»
+
+Complete Section 1 Level 6: Atmosphere Processor
+= Conclua a seção 1, fase 6: Processador atmosférico
+
+Complete Section 1 Level 6 (Atmosphere Processor) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 6 (Processador atmosférico) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 6 (Atmosphere Processor) on Acid Reign difficulty
+= Conclua a seção 1, fase 6 (Processador atmosférico) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 6 (Atmosphere Processor) on Raging Terror difficulty
+= Conclua a seção 1, fase 6 (Processador atmosférico) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 6 (Atmosphere Processor) on Xenomania difficulty
+= Conclua a seção 1, fase 6 (Processador atmosférico) na dificuldade «Xenomania»
+
+Complete Section 1 Level 7: Atmosphere Basement
+= Conclua a seção 1, fase 7: Subsolo atmosférico
+
+Complete Section 1 Level 7 (Atmosphere Basement) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 7 (Subsolo atmosférico) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 7 (Atmosphere Basement) on Acid Reign difficulty
+= Conclua a seção 1, fase 7 (Subsolo atmosférico) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 7 (Atmosphere Basement) on Raging Terror difficulty
+= Conclua a seção 1, fase 7 (Subsolo atmosférico) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 7 (Atmosphere Basement) on Xenomania difficulty
+= Conclua a seção 1, fase 7 (Subsolo atmosférico) na dificuldade «Xenomania»
+
+Complete Section 1 Level 8: Queen's Lair 1
+= Conclua a seção 1, fase 8: Covil da Rainha 1
+
+Complete Section 1 Level 8 (Queen's Lair 1) with 100% kills, secrets and objectives
+= Conclua a seção 1, fase 8 (Covil da Rainha 1) com 100%: abates, segredos e objetivos
+
+Complete Section 1 Level 8 (Queen's Lair 1) on Acid Reign difficulty
+= Conclua a seção 1, fase 8 (Covil da Rainha 1) na dificuldade «Reino do ácido»
+
+Complete Section 1 Level 8 (Queen's Lair 1) on Raging Terror difficulty
+= Conclua a seção 1, fase 8 (Covil da Rainha 1) na dificuldade «Terror furioso»
+
+Complete Section 1 Level 8 (Queen's Lair 1) on Xenomania difficulty
+= Conclua a seção 1, fase 8 (Covil da Rainha 1) na dificuldade «Xenomania»
+
+Complete Section 2 Level 1: Living Quarters
+= Conclua a seção 2, fase 1: Alojamentos
+
+Complete Section 2 Level 1 (Living Quarters) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 1 (Alojamentos) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 1 (Living Quarters) on Acid Reign difficulty
+= Conclua a seção 2, fase 1 (Alojamentos) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 1 (Living Quarters) on Raging Terror difficulty
+= Conclua a seção 2, fase 1 (Alojamentos) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 1 (Living Quarters) on Xenomania difficulty
+= Conclua a seção 2, fase 1 (Alojamentos) na dificuldade «Xenomania»
+
+Complete Section 2 Level 2: Canteen
+= Conclua a seção 2, fase 2: Cantina
+
+Complete Section 2 Level 2 (Canteen) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 2 (Cantina) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 2 (Canteen) on Acid Reign difficulty
+= Conclua a seção 2, fase 2 (Cantina) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 2 (Canteen) on Raging Terror difficulty
+= Conclua a seção 2, fase 2 (Cantina) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 2 (Canteen) on Xenomania difficulty
+= Conclua a seção 2, fase 2 (Cantina) na dificuldade «Xenomania»
+
+Complete Section 2 Level 3: Meeting Tower
+= Conclua a seção 2, fase 3: Torre de reuniões
+
+Complete Section 2 Level 3 (Meeting Tower) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 3 (Torre de reuniões) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 3 (Meeting Tower) on Acid Reign difficulty
+= Conclua a seção 2, fase 3 (Torre de reuniões) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 3 (Meeting Tower) on Raging Terror difficulty
+= Conclua a seção 2, fase 3 (Torre de reuniões) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 3 (Meeting Tower) on Xenomania difficulty
+= Conclua a seção 2, fase 3 (Torre de reuniões) na dificuldade «Xenomania»
+
+Complete Section 2 Level 4: Leadworks
+= Conclua a seção 2, fase 4: Fundição de chumbo
+
+Complete Section 2 Level 4 (Leadworks) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 4 (Fundição de chumbo) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 4 (Leadworks) on Acid Reign difficulty
+= Conclua a seção 2, fase 4 (Fundição de chumbo) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 4 (Leadworks) on Raging Terror difficulty
+= Conclua a seção 2, fase 4 (Fundição de chumbo) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 4 (Leadworks) on Xenomania difficulty
+= Conclua a seção 2, fase 4 (Fundição de chumbo) na dificuldade «Xenomania»
+
+Complete Section 2 Level 5: Mining and Smelting
+= Conclua a seção 2, fase 5: Mineração e fundição
+
+Complete Section 2 Level 5 (Mining and Smelting) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 5 (Mineração e fundição) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 5 (Mining and Smelting) on Acid Reign difficulty
+= Conclua a seção 2, fase 5 (Mineração e fundição) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 5 (Mining and Smelting) on Raging Terror difficulty
+= Conclua a seção 2, fase 5 (Mineração e fundição) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 5 (Mining and Smelting) on Xenomania difficulty
+= Conclua a seção 2, fase 5 (Mineração e fundição) na dificuldade «Xenomania»
+
+Complete Section 2 Level 6: Furnace Controls
+= Conclua a seção 2, fase 6: Controle dos fornos
+
+Complete Section 2 Level 6 (Furnace Controls) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 6 (Controle dos fornos) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 6 (Furnace Controls) on Acid Reign difficulty
+= Conclua a seção 2, fase 6 (Controle dos fornos) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 6 (Furnace Controls) on Raging Terror difficulty
+= Conclua a seção 2, fase 6 (Controle dos fornos) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 6 (Furnace Controls) on Xenomania difficulty
+= Conclua a seção 2, fase 6 (Controle dos fornos) na dificuldade «Xenomania»
+
+Complete Section 2 Level 7: Lead Mould
+= Conclua a seção 2, fase 7: Molde de chumbo
+
+Complete Section 2 Level 7 (Lead Mould) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 7 (Molde de chumbo) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 7 (Lead Mould) on Acid Reign difficulty
+= Conclua a seção 2, fase 7 (Molde de chumbo) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 7 (Lead Mould) on Raging Terror difficulty
+= Conclua a seção 2, fase 7 (Molde de chumbo) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 7 (Lead Mould) on Xenomania difficulty
+= Conclua a seção 2, fase 7 (Molde de chumbo) na dificuldade «Xenomania»
+
+Complete Section 2 Level 8: Queen's Lair 2
+= Conclua a seção 2, fase 8: Covil da Rainha 2
+
+Complete Section 2 Level 8 (Queen's Lair 2) with 100% kills, secrets and objectives
+= Conclua a seção 2, fase 8 (Covil da Rainha 2) com 100%: abates, segredos e objetivos
+
+Complete Section 2 Level 8 (Queen's Lair 2) on Acid Reign difficulty
+= Conclua a seção 2, fase 8 (Covil da Rainha 2) na dificuldade «Reino do ácido»
+
+Complete Section 2 Level 8 (Queen's Lair 2) on Raging Terror difficulty
+= Conclua a seção 2, fase 8 (Covil da Rainha 2) na dificuldade «Terror furioso»
+
+Complete Section 2 Level 8 (Queen's Lair 2) on Xenomania difficulty
+= Conclua a seção 2, fase 8 (Covil da Rainha 2) na dificuldade «Xenomania»
+
+Complete Section 3 Level 1: Tunnels
+= Conclua a seção 3, fase 1: Túneis
+
+Complete Section 3 Level 1 (Tunnels) with 100% kills, secrets and objectives
+= Conclua a seção 3, fase 1 (Túneis) com 100%: abates, segredos e objetivos
+
+Complete Section 3 Level 1 (Tunnels) on Acid Reign difficulty
+= Conclua a seção 3, fase 1 (Túneis) na dificuldade «Reino do ácido»
+
+Complete Section 3 Level 1 (Tunnels) on Raging Terror difficulty
+= Conclua a seção 3, fase 1 (Túneis) na dificuldade «Terror furioso»
+
+Complete Section 3 Level 1 (Tunnels) on Xenomania difficulty
+= Conclua a seção 3, fase 1 (Túneis) na dificuldade «Xenomania»
+
+Complete Section 3 Level 2: Canyons and Catacombs
+= Conclua a seção 3, fase 2: Cânions e catacumbas
+
+Complete Section 3 Level 2 (Canyons and Catacombs) with 100% kills, secrets and objectives
+= Conclua a seção 3, fase 2 (Cânions e catacumbas) com 100%: abates, segredos e objetivos
+
+Complete Section 3 Level 2 (Canyons and Catacombs) on Acid Reign difficulty
+= Conclua a seção 3, fase 2 (Cânions e catacumbas) na dificuldade «Reino do ácido»
+
+Complete Section 3 Level 2 (Canyons and Catacombs) on Raging Terror difficulty
+= Conclua a seção 3, fase 2 (Cânions e catacumbas) na dificuldade «Terror furioso»
+
+Complete Section 3 Level 2 (Canyons and Catacombs) on Xenomania difficulty
+= Conclua a seção 3, fase 2 (Cânions e catacumbas) na dificuldade «Xenomania»
+
+Complete Section 3 Level 3: Secrets
+= Conclua a seção 3, fase 3: Segredos
+
+Complete Section 3 Level 3 (Secrets) with 100% kills, secrets and objectives
+= Conclua a seção 3, fase 3 (Segredos) com 100%: abates, segredos e objetivos
+
+Complete Section 3 Level 3 (Secrets) on Acid Reign difficulty
+= Conclua a seção 3, fase 3 (Segredos) na dificuldade «Reino do ácido»
+
+Complete Section 3 Level 3 (Secrets) on Raging Terror difficulty
+= Conclua a seção 3, fase 3 (Segredos) na dificuldade «Terror furioso»
+
+Complete Section 3 Level 3 (Secrets) on Xenomania difficulty
+= Conclua a seção 3, fase 3 (Segredos) na dificuldade «Xenomania»
+
+Complete Section 3 Level 4: Drop Lifts
+= Conclua a seção 3, fase 4: Elevadores de carga
+
+Complete Section 3 Level 4 (Drop Lifts) with 100% kills, secrets and objectives
+= Conclua a seção 3, fase 4 (Elevadores de carga) com 100%: abates, segredos e objetivos
+
+Complete Section 3 Level 4 (Drop Lifts) on Acid Reign difficulty
+= Conclua a seção 3, fase 4 (Elevadores de carga) na dificuldade «Reino do ácido»
+
+Complete Section 3 Level 4 (Drop Lifts) on Raging Terror difficulty
+= Conclua a seção 3, fase 4 (Elevadores de carga) na dificuldade «Terror furioso»
+
+Complete Section 3 Level 4 (Drop Lifts) on Xenomania difficulty
+= Conclua a seção 3, fase 4 (Elevadores de carga) na dificuldade «Xenomania»
+
+Complete Section 3 Level 5: Egg Chambers
+= Conclua a seção 3, fase 5: Câmaras de ovos
+
+Complete Section 3 Level 5 (Egg Chambers) with 100% kills, secrets and objectives
+= Conclua a seção 3, fase 5 (Câmaras de ovos) com 100%: abates, segredos e objetivos
+
+Complete Section 3 Level 5 (Egg Chambers) on Acid Reign difficulty
+= Conclua a seção 3, fase 5 (Câmaras de ovos) na dificuldade «Reino do ácido»
+
+Complete Section 3 Level 5 (Egg Chambers) on Raging Terror difficulty
+= Conclua a seção 3, fase 5 (Câmaras de ovos) na dificuldade «Terror furioso»
+
+Complete Section 3 Level 5 (Egg Chambers) on Xenomania difficulty
+= Conclua a seção 3, fase 5 (Câmaras de ovos) na dificuldade «Xenomania»
+
+Complete Section 3 Level 6: Queen's Lair 3
+= Conclua a seção 3, fase 6: Covil da Rainha 3
+
+Complete Section 3 Level 6 (Queen's Lair 3) with 100% kills, secrets and objectives
+= Conclua a seção 3, fase 6 (Covil da Rainha 3) com 100%: abates, segredos e objetivos
+
+Complete Section 3 Level 6 (Queen's Lair 3) on Acid Reign difficulty
+= Conclua a seção 3, fase 6 (Covil da Rainha 3) na dificuldade «Reino do ácido»
+
+Complete Section 3 Level 6 (Queen's Lair 3) on Raging Terror difficulty
+= Conclua a seção 3, fase 6 (Covil da Rainha 3) na dificuldade «Terror furioso»
+
+Complete Section 3 Level 6 (Queen's Lair 3) on Xenomania difficulty
+= Conclua a seção 3, fase 6 (Covil da Rainha 3) na dificuldade «Xenomania»
+
+Find and complete Section 1 Supply Drop 1: Ammunition Dump
+= Encontre e conclua a seção 1, suprimentos 1: Depósito de munição
+
+Find and complete Section 1 Supply Drop 2: Ammunition Dump 2
+= Encontre e conclua a seção 1, suprimentos 2: Depósito de munição 2
+
+Find and complete Section 1 Supply Drop 3: Ammunition Dump 3
+= Encontre e conclua a seção 1, suprimentos 3: Depósito de munição 3
+
+Find and complete Section 1 Supply Drop 4: Security Catwalks
+= Encontre e conclua a seção 1, suprimentos 4: Passarelas de segurança
+
+Find and complete Section 2 Supply Drop 1: Tunnels and Ducts 1
+= Encontre e conclua a seção 2, suprimentos 1: Túneis e dutos 1
+
+Find and complete Section 2 Supply Drop 2: Tunnels and Ducts 2
+= Encontre e conclua a seção 2, suprimentos 2: Túneis e dutos 2
+
+Find and complete Section 3 Supply Drop 1: Inorganics 1
+= Encontre e conclua a seção 3, suprimentos 1: Inorgânicos 1
+
+Find and complete Section 3 Supply Drop 2: Inorganics 2
+= Encontre e conclua a seção 3, suprimentos 2: Inorgânicos 2
+
+OPTIONS
+= OPÇÕES
+
+GRAPHICS
+= GRÁFICOS
+
+VOLUME
+= VOLUME
+
+CONTROLS
+= CONTROLES
+
+CONTROLLER
+= CONTROLE
+
+CONTROLLER-BINDINGS
+= BOTÕES DO CONTROLE
+
+DIFFICULTY
+= DIFICULDADE
+
+NEW-DIFFICULTY
+= DIFICULDADE
+
+SURVIVAL
+= SOBREVIVÊNCIA
+
+COOP
+= COOPERATIVO
+
+COOP-LOBBY
+= SALA
+
+COOP-PAUSE
+= PAUSA
+
+COOP-SCORES
+= PONTOS
+
+COOP-RESULTS
+= RESULTADOS
+
+STATS
+= ESTATÍSTICAS
+
+ACHIEVEMENTS
+= CONQUISTAS
+
+UNLOCKED ACHIEVEMENTS
+= CONQUISTAS DESBLOQUEADAS
+
+REPLAYS
+= REPLAYS
+
+COLONY ISOLATION
+= EXTERMÍNIO
+
+EXTERMINATION LOAD
+= CARREGAR EXTERMÍNIO
+
+EXTERMINATION SAVE
+= SALVAR EXTERMÍNIO
+
+LOAD
+= CARREGAR
+
+SAVE
+= SALVAR
+
+PASSWORD
+= SENHA
+
+CONFIRM
+= SAIR
+
+NEW-CONFIRM
+= JOGO NOVO
+
+RESTART-CONFIRM
+= REINICIAR?
+
+CHEATS
+= CÓDIGOS
+
+CREDITS
+= CRÉDITOS
+
+MISSION
+= MISSÃO
+
+MAP
+= MAPA
+
+SURVIVAL RESULTS
+= RESULTADOS DA SOBREVIVÊNCIA
+
+SURVIVAL-HISTORY
+= HISTÓRICO DA SOBREVIVÊNCIA
+
+STATE SAVE
+= SALVAR ESTADO
+
+STATE LOAD
+= CARREGAR ESTADO
+
+PROGRESS NOT SAVED
+= NÃO SALVO
+
+NEXT WAVE IN #
+= PRÓXIMA ONDA EM #
+
+WAVE #/#
+= ONDA #/#
+
+ENEMIES #
+= INIMIGOS #
+
+LIVES #
+= VIDAS #
+
+SCORE #
+= PONTOS #
+
+# WAVES, # LIVES
+= # ONDAS, # VIDAS
+
+# LIVES LEFT
+= RESTAM # VIDAS
+
+XENOS LEFT #
+= XENOS RESTANTES: #
+
+CREW ID TAGS # / #
+= PLACAS DA TRIPULAÇÃO # / #
+
+Section # Level #
+= Seção # fase #
+
+Section # - Level #
+= Seção # - fase #
+
+Section # Supply Drop #
+= Seção #, suprimentos #
+
+# batteries available
+= # baterias disponíveis
+
+Batteries #
+= Baterias #
+
+Kills #
+= Abates #
+
+# Available
+= # disponíveis
+
+Ammunition #
+= Munição #
+
+Ammunition #   Clips #
+= Munição #   Carregadores #
+
+#/# unlocked
+= #/# desbloqueadas
+
+# points
+= # pontos
+
+Mission: #%
+= Missão: #%
+
+Required: #%
+= Necessário: #%
+
+Track #
+= Faixa #
+
+Wave #
+= Onda #
+
+# degrees
+= # graus
+
+Slot #
+= Espaço #
+
+Slot # - Empty
+= Espaço # - vazio
+
+Slot # - Level #
+= Espaço # - fase #
+
+Extermination level # saved to slot #
+= Nível de Extermínio # salvo no espaço #
+
+State saved to slot #
+= Estado salvo no espaço #
+
+State loaded from slot #
+= Estado carregado do espaço #
+
+@mission 1.1.1
+@title Entrada
+&0Limpe a entrada para a equipe de
+&0desembarque dos fuzileiros: remova
+&0as barricadas de caixas e barris e
+&0acabe com os &1xenomorfos&0 que
+&0encontrar.
+#
+&0Os &1barris&0 são blindados para o
+&0transporte: sua 9 mm não faz nada
+&0neles. Ache outro jeito.
+@end
+
+@mission 1.1.2
+@title Complexo externo
+&0Encontre a sala de distribuição
+&0principal e ative os três painéis
+&0de controle. Assim você poderá ir
+&0mais fundo na colônia.
+#
+&0Recolha as &1cargas sísmicas&0: elas são
+&0necessárias para derrubar as
+&1paredes provisórias&0.
+@end
+
+@mission 1.1.3
+@title Depósito de munição 1
+&0Aqui você pode reabastecer o arsenal,
+&0mas só conseguimos ficar no ar por
+&160 segundos&0: a zona está prestes a
+&0se autodestruir.
+#
+&0Arme-se antes que a gente tire você.
+@end
+
+@mission 1.1.4
+@title Depósito de munição 2
+&0Aqui você pode reabastecer o arsenal,
+&0mas só conseguimos ficar no ar por
+&160 segundos&0: a zona está prestes a
+&0se autodestruir.
+#
+&0Arme-se antes que a gente tire você.
+@end
+
+@mission 1.1.5
+@title Depósito de munição 3
+&0Aqui você pode reabastecer o arsenal,
+&0mas só conseguimos ficar no ar por
+&160 segundos&0: a zona está prestes a
+&0se autodestruir.
+#
+&0Arme-se antes que a gente tire você.
+@end
+
+@mission 1.2.2
+@title Salas de recreação
+&0A reconquista da colônia vai bem.
+&0Mas, como temíamos, nosso pessoal
+&0de &1segurança&0 está infectado e
+&0precisa ser eliminado.
+#
+&0Acenda &1todas as luzes&0, destrua tudo
+&0o que estiver vivo e recue para que
+&0possamos retirar os corpos e ocupar
+&0a área de novo.
+@end
+
+@mission 1.3.1
+@title Laboratório médico
+&0Outra área da colônia está
+&0totalmente infectada.
+#
+&0Elimine todas as &1formas de vida
+&1hostis&0 para que os fuzileiros
+&0garantam a área e recolham as
+&0amostras suspeitas.
+#
+&0Pegue todas as &1placas&0 para confirmar
+&0que ninguém levou amostras sem
+&0que nós soubéssemos.
+@end
+
+@mission 1.4.1
+@title Garagem
+&0Antes da infecção, alguns colonos
+&0quiseram tirar amostras para
+&0lucrar, supostamente a mando da
+&0Companhia.
+#
+&0Todas as caixas passavam pela
+&0garagem. &1Destrua todas as caixas e
+&1o conteúdo&0 para acabar com esse
+&0contrabando.
+@end
+
+@mission 1.5.4
+@title Subnível atmosférico
+&0Esta seção é o depósito ideal de
+&0casulos xenomorfos e a beira do que
+&0achamos ser o ninho da Rainha.
+#
+&0Lançamos &1sintéticos&0 para proteger os
+&0colonos, mas todos os colonos
+&0estão &1infectados&0. Os &1sintéticos&0
+&0seguem de guarda. Elimine-os para
+&0chegar ao covil.
+@end
+
+@mission 1.5.5
+@title Passarelas de segurança
+&0Aqui você pode reabastecer o
+&0arsenal. O calor do processador é
+&0enorme e pode derrubar os motores.
+&0Só aguentamos &130 segundos&0.
+@end
+
+@mission 1.6.1
+@title Subsolo atmosférico
+&0Procure os colonos que restam e
+&0recupere as &1placas&0 deles para medir
+&0a rapidez e o alcance da infecção.
+#
+&0Achamos que esses &1colonos&0 ainda
+&0estão vivos. Vasculhe bem a área
+&0atrás de ninhos onde os mantenham.
+@end
+
+@mission 1.6.2
+@title Covil da Rainha
+&0Parece que você encontrou a
+&1Rainha&0. Elimine-a para que apaguemos
+&0qualquer vestígio de vida e voltemos
+&0a povoar a colônia.
+#
+&0Boa sorte.
+@end
+
+@mission 2.1.1
+@title Alojamentos
+&0A prisão caiu diante de uma &1nova&0
+&0cepa de xenomorfos.
+#
+&0Destrua tudo o que estiver vivo e
+&1procure os depósitos de armas&0 dos
+&0antigos detentos. Que nada te pare.
+@end
+
+@mission 2.1.2
+@title Cantina
+&0Esta é uma área de segurança máxima.
+#
+&0Todos os presos desapareceram.
+&0As &1placas&0 deles estão espalhadas
+&0pela seção inteira.
+#
+&1Recupere&0 todas as &1placas&0 para avaliar
+&0a fundo as capacidades desta
+&0nova cepa.
+@end
+
+@mission 2.1.3
+@title Torre de reuniões
+&0Precisamos de acesso à &1Torre de
+&1reuniões central&0. Pela idade do
+&0maquinário, muitos painéis das
+&0plataformas ficam longe dos seus
+&0mecanismos.
+#
+&1Baixe todos os elevadores&0 e &1abra
+&1todas as portas&0 para dar acesso
+&0livre à torre inteira.
+@end
+
+@mission 2.2.2
+@title Fundição de chumbo
+&0Sem manutenção, muitos &1canos de
+&1gás pressurizado&0 da fundição se
+&0deterioraram e entrar é muito
+&0perigoso.
+#
+&0Encontre os painéis que alimentam
+&0os &1jatos de chamas&0 e &1corte o
+&1gás&0.
+@end
+
+@mission 2.4.2
+@title Túneis e dutos
+&0Paramos os ventiladores por um
+&0instante. Entre e se arme com o
+&0estoque que os detentos esconderam.
+#
+&0Calculamos que você tem &160 segundos&0.
+@end
+
+@mission 2.4.3
+@title Túneis e dutos
+&0Paramos os ventiladores por um
+&0instante. Entre e se arme com o
+&0estoque que os detentos esconderam.
+#
+&0Calculamos que você tem &160 segundos&0.
+@end
+
+@mission 2.3.1
+@title Mineração e fundição
+&0De novo tudo indica um plano ilegal
+&0para levar amostras à Terra por
+&0dinheiro. Algo totalmente &1contrário&0
+&0à religião da prisão.
+#
+&1Destrua todas as caixas&0 que possam
+&0conter amostras e qualquer ser
+&0que cruzar seu caminho.
+@end
+
+@mission 2.3.2
+@title Controle dos fornos
+&0O calor e a pressão estouraram
+&0canos de vapor: a área é muito
+&0perigosa.
+#
+&0Entre, encontre os painéis do
+&1vapor&0 e &1feche-o&0 para que outra
+&0equipe possa entrar com segurança.
+@end
+
+@mission 2.6.2
+@title Molde de chumbo
+&0Vamos deixar você numa área habitada
+&0por uma &1cepa canina&0 de xenomorfos.
+&0É muito perigosa e frustrou todas
+&0as tentativas de garantir a área.
+#
+&0Entre e &1abra todas as áreas&0
+&0abrindo &1todas as portas pelos
+&1painéis&0 da sala principal.
+#
+@end
+
+@mission 2.6.3
+@title Covil da Rainha
+&0Localizamos a Rainha. Precisamos
+&0acabar com ela se quisermos refazer
+&0a prisão para outros detentos.
+#
+&1Destrua-a&0 e &1toda a prole&0 dela
+&0para que limpemos qualquer
+&0rastro dessa coisa.
+@end
+
+@mission 3.1.1
+@title Túneis
+&0Achamos que a infecção saiu desta
+&1nave de osso&0 abandonada. Precisamos
+&0explorá-la para achar a origem dos
+&0xenomorfos neste planeta.
+#
+&0Use os &1elevadores&0 biomecânicos e
+&0abra caminho até a cabine do
+&0piloto.
+@end
+
+@mission 3.2.1
+@title Cabine do piloto
+&0Destas câmaras se chega a toda a
+&0nave de osso. Encontre a &1eclusa
+&1ativa&0 para avançar.
+#
+&0A partir deste ponto central,
+&0garanta cada seção para que nossas
+&0equipes possam entrar.
+@end
+
+@mission 3.3.1
+@title Cânions e catacumbas
+&0Numa tentativa anterior de controlar
+&0esta área, escaparam cepas &1caninas&0
+&0de xenomorfos.
+#
+&0Procure os covis escondidos onde
+&0elas se abrigam e &1destrua esses
+&1xenomorfos&0.
+@end
+
+@mission 3.2.2
+@title Cabine do piloto
+&0Muito bem. Você voltou ao centro da
+&0nave e abriu &1outra eclusa&0.
+#
+&0Não perca tempo. Ainda há áreas
+&0para garantir e o tempo aperta.
+@end
+
+@mission 3.5.1
+@title Segredos
+&0A última equipe de desembarque foi
+&0capturada e infectada. Encontre-os
+&0e mate-os para que não gerem mais
+&0dos seus.
+#
+&0Recolha as &1placas&0 deles como prova
+&0de que cada um foi &1eliminado&0.
+@end
+
+@mission 3.5.2
+@title Inorgânicos 1
+&0Detectamos materiais inorgânicos
+&0ao lado de uma área de xenomorfos
+&0adultos. Achamos que é munição.
+#
+&0Você tem &145 segundos&0 para entrar e
+&0se abastecer antes que a gente tire você.
+@end
+
+@mission 3.2.3
+@title Cabine do piloto
+&0Você volta à &1câmara principal&0 da
+&0nave. Seu esforço abriu outra
+&0seção que podemos garantir.
+#
+&0Infelizmente, você deixou entrar
+&0alguns &1xenomorfos&0. Melhor
+&1acabar com eles&0 antes de seguir.
+@end
+
+@mission 3.7.1
+@title Elevadores de carga
+&0Colocaram &1sintéticos&0 aqui para
+&1desencorajar&0 os &1contrabandistas&0 de
+&0amostras. Não podemos mais retirá-los
+&0e eles matam assim que veem você.
+#
+&0Segundo nossos dados, a Companhia
+&0pode perder esses... funcionários.
+&1Elimine-os&0 para abrir a área.
+@end
+
+@mission 3.5.3
+@title Inorgânicos 2
+&0Detectamos mais materiais
+&0inorgânicos na nave de osso.
+&0Achamos que também é munição.
+#
+&0Você tem &145 segundos&0 para entrar e
+&0se abastecer antes que a gente tire
+&0você desta zona perigosa.
+@end
+
+@mission 3.2.4
+@title Cabine do piloto
+&0Você volta à câmara principal da
+&0nave. Outra seção se abriu. Pelo
+&0número de guerreiros, você deve
+&0estar bem dentro da nave de osso.
+@end
+
+@mission 3.8.1
+@title Câmaras de ovos
+&0Achamos que você está &1perto&0 do
+&1berçário central&0, com ovos para
+&0infectar qualquer colônia.
+#
+&1Destrua&0 todos os &1ovos&0 pelo futuro
+&0de quem visitar este lugar
+&0desolado.
+@end
+
+@mission 3.2.5
+@title Cabine do piloto
+&0Você se aproxima das últimas seções
+&0da &1nave de osso&0. Cuidado: segundo
+&0nossos dados, uma &1Rainha&0 está
+&0construindo um ninho.
+#
+&1Limpe a câmara principal&0 de qualquer
+&0ameaça para recolhermos o piloto
+&0morto.
+@end
+
+@mission 3.9.1
+@title Covil da Rainha
+&0Chegou a última tarefa.
+#
+&0Tudo termina onde começou.
+#
+&0&1Você&0 precisa conseguir.
+#
+@end
+
+Dynamic effects: Off
+= Efeitos dinâmicos: desligados
+
+Dynamic effects: Lighting
+= Efeitos dinâmicos: luz dinâmica
+
+Dynamic effects: Glow
+= Efeitos dinâmicos: brilho de disparo
+
+Dynamic effects: Both
+= Efeitos dinâmicos: luz e brilho
+
+Aim and controller
+= Mira e controle
+
+Left stick deadzone
+= Zona morta do analógico esquerdo
+
+Right stick deadzone
+= Zona morta do analógico direito

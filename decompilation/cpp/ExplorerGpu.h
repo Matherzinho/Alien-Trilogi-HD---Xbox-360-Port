@@ -1,0 +1,52 @@
+#pragma once
+#define NOMINMAX
+#include <windows.h>
+#include <filesystem>
+#include <memory>
+#include <vector>
+#include <array>
+struct ExplorerGpuVertex {float x,y,z,u,v,r,g,b,a;};
+// One GPU scene implementation shared by D3D11, D3D12 and Vulkan.
+class ExplorerGpu {
+public:
+ ExplorerGpu();~ExplorerGpu();
+ bool initialize(HWND,const std::filesystem::path&,unsigned backend,bool vsync=true);
+ std::vector<unsigned> supportedAntialiasing()const;unsigned setAntialiasing(unsigned);unsigned antialiasing()const;void setTextureFiltering(unsigned);unsigned textureFiltering()const;void setVsync(bool);void invalidate();HDC begin(unsigned width,unsigned height,unsigned uiWidth=0,unsigned uiHeight=0);
+#ifdef _XBOX_PROFILE
+ // Console: faces are worked out on two cores, each emitting into its own lane (0 or 1).
+ void opaqueFan(const std::vector<unsigned>* texture,const ExplorerGpuVertex* vertices,unsigned count,bool fog,unsigned lane);
+#endif
+ void opaqueFan(const std::vector<unsigned>* texture,const ExplorerGpuVertex* vertices,unsigned count,bool fog);
+ void triangle(const std::vector<unsigned>* texture,const std::array<ExplorerGpuVertex,3>&,bool fog=true,bool additive=false,bool translucent=false);
+ void sprite(const std::vector<unsigned>& pixels,unsigned width,unsigned height,float left,float top,float scale,float z,bool flipped,float roll=0.0f,float originX=0.0f,float originY=0.0f);
+ void damageFlash(float amount);
+ void setCrt(bool on);   // the CRT filter over this frame's world and HUD (ExplorerCrt.h)
+ void setBrightness(float value);void setFogScale(float);void setGrade(const unsigned char* curve,bool on);   // Graphics > Brightness's tone curve, the world only   // the world's (not the HUD's) brightness curve exponent, 1 = as the original
+ // A first-person sprite for this frame (the weapon), in HUD coordinates: over the world, under the HUD layer.
+ void hudSprite(const std::vector<unsigned>& pixels,unsigned width,unsigned height,float left,float top,float scale);   // a red vignette for this frame, over the world and under the HUD
+#ifdef _XBOX_PROFILE
+ // Console: a HUD picture kept on the GPU (slot 0-7, uploaded when it changes), its columns [u0,u1) drawn at left,top.
+ // Zero pixels are see-through. `pixels` must stay as it is until finish().
+ void attachmentSprite(const std::vector<unsigned>& pixels,unsigned w,unsigned h,float left,float top,float scale);
+ void setMuzzleGlow(float intensity);
+ void warmEffect(const std::vector<unsigned>& page);
+ void streamEnemySprites(bool enabled);
+ void warmEnemySprite(const std::vector<unsigned>& pixels,unsigned width,unsigned height);
+ void warmAttachment(const std::vector<unsigned>& pixels,unsigned width,unsigned height);
+ bool warmAttachmentRemaster(const std::filesystem::path& root);
+ bool attachmentRemaster(int frame,float left,float top,float scale);
+ void warmHd(const std::vector<const std::vector<unsigned>*>& pages);
+ unsigned* uiPixels();   // the UI picture begin() gave a DC for, cleared to 0
+ void hudImage(unsigned slot,const std::vector<unsigned>& pixels,unsigned width,unsigned height,unsigned u0,unsigned u1,float left,float top,float scale);
+#endif
+ // The HUD on its own layer (HUD opacity under 100%): drawn over the HUD layer at alpha (0-255), this frame only.
+ void hudLayer(const unsigned* pixels,unsigned width,unsigned height,unsigned alpha);
+ void setDepthOfField(float strength);void finish(bool opaque,unsigned brightness=255);void setPhotoFilter(unsigned filter);
+ void screenshot(const std::filesystem::path&);const char* name()const;
+ unsigned drawCalls()const;unsigned triangles()const;
+private:
+#ifdef _XBOX_PROFILE
+ void drawHudSprite(const std::vector<unsigned>& pixels,unsigned w,unsigned h,float left,float top,float scale,bool attachment);
+#endif
+ struct Impl;std::unique_ptr<Impl> p;
+};
